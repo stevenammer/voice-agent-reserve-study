@@ -1,0 +1,61 @@
+# Voice agent reserve study
+
+Does keeping one speech worker in reserve make a voice AI answer callers faster on a cheap laptop? We wrote the pass and fail rules down first, then ran it on real hardware.
+
+## The answer, at a glance
+
+![Reserve worker results: collisions dropped from 91% to 18%, but caller wait didn't improve](docs/results-at-a-glance.png)
+
+- **The reserve did what it says.** Replies that started with all 3 speech workers busy dropped from 91% to 18% (whole replies) and from 85% to 44% (first sentence first).
+- **Callers didn't wait less.** For whole replies the extra wait moved +7.5 ms (95% interval -9 to +24 ms): noise. For first-sentence replies it was too close to call (+6%, interval -25% to +73%).
+- **Why:** the meltdown the reserve was built to prevent showed up in the simulator but never on real hardware: 0 blowups in all 80 runs.
+- **Verdict:** don't adopt it. The mechanism worked; the thing the caller feels didn't move.
+
+## What was tested
+
+A voice agent turns each reply into speech with three one-thread Piper workers on an Intel N100 laptop. It can start speaking whole replies or just the first sentence while the rest renders. The idea under test, `R(1)`: always keep one worker free for the reply the caller is waiting on, instead of letting predicted-but-unneeded renders take every worker.
+
+- **Callers and dialogue:** synthetic. A fictional public library help line ("Color is fifty cents a page"). No real calls, people or recordings.
+- **Hardware:** real. Real Piper text-to-speech (the public `en_US-lessac-medium` voice) rendering on the laptop's CPU while scripted callers talk on a timer.
+- **Design:** four setups (whole or first sentence, with or without the reserve), 20 fresh seeds each, 10 calls per run, order rotated per seed (Latin square). 80 runs total. Nothing else heavy ran on the machine: scheduled jobs were paused, and a preflight required the 1- and 5-minute load to be at or below 1 before starting.
+
+## The rules, written before the run
+
+From [the preregistration](study9/PREREGISTRATION_STUDY9.md):
+
+| Gate | Rule | Result |
+| --- | --- | --- |
+| H1, mechanism | With the reserve, fewer renders start with all 3 workers busy, for both policies | **Pass** (91% to 18%; 85% to 44%) |
+| H2, benefit | Whole replies with the reserve have lower mean extra wait (paired bootstrap 95% interval below zero) | **Fail** (+7.5 ms, interval -9 to +24 ms) |
+| H3, no cost | First-sentence replies with the reserve are not more than 10% worse (interval upper end below +10%) | **Fail, inconclusive** (+6%, interval -25% to +73%) |
+
+Reported, not gated: the simulator predicted the reserve would cost 57 to 85 ms; the measured differences were +1 to +7 ms. First-sentence replies beat whole replies in both setups (extra wait 19 to 21 ms vs 45 to 52 ms; P95 latency 0.91 s vs 1.02 s), but that comparison wasn't a gate here and an earlier study didn't replicate it, so it's a lead for a future preregistered study, not a finding.
+
+## Honest limits
+
+- One laptop, one voice, one synthetic domain, one run. Small absolute numbers (tens of milliseconds).
+- An earlier attempt the same day started by mistake at noon under heavy load (a scheduling bug in the operator's wrapper). It was stopped, set aside unread and excluded under the preregistration's interruption rule. Its receipt is kept in [study9/results/aborted/](study9/results/aborted/) for transparency. The full account is in [study9/CONTINUATION.md](study9/CONTINUATION.md).
+- The code is published exactly as it ran, including its hard-coded path to the voice model.
+
+## Reproduce
+
+Re-analyze the published raw results (Python 3.10+, standard library only):
+
+```sh
+cd study9 && python3 run9.py --analyze results/real9.json
+```
+
+Run the tests (needs `pytest`):
+
+```sh
+python3 -m pytest -q study9/test_study9.py
+```
+
+Run the hardware study yourself: install `piper-tts` and `onnxruntime`, download the public Piper voice `en_US-lessac-medium` (`.onnx` and `.onnx.json`), point `MODEL` in `study9/run9.py` and `study9/rt9.py` at it, then `python3 study9/run9.py --preflight` and `python3 study9/run9.py --run-hardware`. Expect about 3 hours on an N100-class machine.
+
+## Files
+
+- `study9/`: the preregistration, the run log, the hardware runner (`run9.py`, `rt9.py`), the simulator with the reserve rule (`sim9.py`), tests, raw results (`results/real9.json`, numbers only) and the analysis output.
+- `sim.py`, `policies.py`, `study2/`, `study3/`, `study5/`, `study7/`: the earlier simulator and policy code this study builds on, plus the measured speech-timing tables for the synthetic library replies.
+
+MIT licensed. Built with AI coding agents under rules written before the run, and checked by an independent re-analysis.

@@ -1,0 +1,75 @@
+{
+  "kind": "n100-piper-analysis",
+  "episodes_per_arm": 20,
+  "H1": {
+    "pass": true,
+    "by_policy": {
+      "whole": true,
+      "first": true
+    }
+  },
+  "H2": {
+    "unit": "seconds",
+    "point": 0.007476481945905347,
+    "ci95": [
+      -0.00940737189128809,
+      0.023921049194055445
+    ],
+    "pass": false
+  },
+  "H3": {
+    "unit": "relative change",
+    "point": 0.06236738227582908,
+    "ci95": [
+      -0.24951412694334016,
+      0.7295587249239772
+    ],
+    "pass": false
+  },
+  "policies": {
+    "whole-r0": {
+      "turns": 1717,
+      "extra_mean_s": 0.044537350160327616,
+      "latency_p95_s": 1.0231457565997593,
+      "latency_p99_s": 1.3819784843932013,
+      "dead_air_mean_s": 0.045033773574886526,
+      "blowups": 0,
+      "render_s": 5854.953879271401,
+      "median_render_s": 0.7382845075335354,
+      "share_started_at_full_occupancy": 0.911018024879411
+    },
+    "whole-r1": {
+      "turns": 1717,
+      "extra_mean_s": 0.05201383210623296,
+      "latency_p95_s": 1.0221435358000122,
+      "latency_p99_s": 1.3428304504254953,
+      "dead_air_mean_s": 0.05201383210623205,
+      "blowups": 0,
+      "render_s": 4319.288886066992,
+      "median_render_s": 0.6357909350190312,
+      "share_started_at_full_occupancy": 0.1753391978529894
+    },
+    "first-r0": {
+      "turns": 1717,
+      "extra_mean_s": 0.019437420053482115,
+      "latency_p95_s": 0.9055782312925231,
+      "latency_p99_s": 1.1736454467571211,
+      "dead_air_mean_s": 0.019437420053481043,
+      "blowups": 0,
+      "render_s": 5423.815720333019,
+      "median_render_s": 0.7525344549212605,
+      "share_started_at_full_occupancy": 0.8512339721494554
+    },
+    "first-r1": {
+      "turns": 1717,
+      "extra_mean_s": 0.020649681060413504,
+      "latency_p95_s": 0.9055782312925231,
+      "latency_p99_s": 1.1492628488533967,
+      "dead_air_mean_s": 0.020649681060412473,
+      "blowups": 0,
+      "render_s": 4534.605096688261,
+      "median_render_s": 0.6817497990559787,
+      "share_started_at_full_occupancy": 0.4379045611922324
+    }
+  }
+}

@@ -1,0 +1,865 @@
+{
+"threads": 1,
+"seed": 12,
+"load_before": 8.32080078125,
+"load_after": 8.490234375,
+"cpu": "Intel N100",
+"model": "piper en_US-lessac-medium",
+"rows": [
+{
+"reply": 1,
+"part": "core_rest",
+"text": "The new due date is December nineteenth.",
+"pass": 0,
+"render_s": 1.0073603460332379,
+"audio_s": 2.2291156462585033,
+"rtf": 0.45191031148341665
+},
+{
+"reply": 5,
+"part": "head",
+"text": "That title has a waitlist of six people right now.",
+"pass": 0,
+"render_s": 1.2155362539924681,
+"audio_s": 2.972154195011338,
+"rtf": 0.4089748291097095
+},
+{
+"reply": 21,
+"part": "head",
+"text": "The tax help program starts in February.",
+"pass": 0,
+"render_s": 0.982836258946918,
+"audio_s": 2.670294784580499,
+"rtf": 0.3680628313481579
+},
+{
+"reply": 6,
+"part": "core_rest",
+"text": "You'll get a text with a temporary code in a minute.",
+"pass": 0,
+"render_s": 1.0209743630839512,
+"audio_s": 2.705124716553288,
+"rtf": 0.377422289196639
+},
+{
+"reply": 11,
+"part": "head",
+"text": "That item was returned this morning.",
+"pass": 0,
+"render_s": 0.7722725420026109,
+"audio_s": 2.020136054421769,
+"rtf": 0.38228739114488075
+},
+{
+"reply": 26,
+"part": "exit",
+"text": "Are you looking for something in particular?",
+"pass": 0,
+"render_s": 0.8702414890285581,
+"audio_s": 2.066575963718821,
+"rtf": 0.42110307305740224
+},
+{
+"reply": -1,
+"part": "bridge",
+"text": "Sure.",
+"pass": 0,
+"render_s": 0.23331869300454855,
+"audio_s": 0.5224489795918368,
+"rtf": 0.44658656082901865
+},
+{
+"reply": 29,
+"part": "head",
+"text": "Laptops can be borrowed for use inside the building.",
+"pass": 0,
+"render_s": 1.1246556650148705,
+"audio_s": 2.8792743764172335,
+"rtf": 0.3906038529104381
+},
+{
+"reply": 7,
+"part": "exit",
+"text": "Want me to tell you how to borrow it on your phone?",
+"pass": 0,
+"render_s": 1.0592768479837105,
+"audio_s": 2.681904761904762,
+"rtf": 0.3949718360734716
+},
+{
+"reply": 5,
+"part": "core_rest",
+"text": "I can add you, and you'd likely get it in about three weeks.",
+"pass": 0,
+"render_s": 1.259482336929068,
+"audio_s": 3.215963718820862,
+"rtf": 0.39163449810026435
+},
+{
+"reply": 24,
+"part": "exit",
+"text": "Is there a different title you want instead?",
+"pass": 0,
+"render_s": 0.7790879040258005,
+"audio_s": 2.066575963718821,
+"rtf": 0.3769945638116419
+},
+{
+"reply": 25,
+"part": "head",
+"text": "The book sale runs this Saturday from nine to three.",
+"pass": 0,
+"render_s": 1.0525315960403532,
+"audio_s": 2.681904761904762,
+"rtf": 0.3924567385803874
+},
+{
+"reply": 4,
+"part": "core_rest",
+"text": "You can pay it online or at any front desk.",
+"pass": 0,
+"render_s": 0.9516093929996714,
+"audio_s": 2.461315192743764,
+"rtf": 0.3866263840588656
+},
+{
+"reply": 2,
+"part": "head",
+"text": "Your card expired last month, but renewing it is free.",
+"pass": 0,
+"render_s": 1.1776928869076073,
+"audio_s": 3.4481632653061225,
+"rtf": 0.3415420895979685
+},
+{
+"reply": 25,
+"part": "exit",
+"text": "Want me to email you the details?",
+"pass": 0,
+"render_s": 0.7458183239214122,
+"audio_s": 2.0549659863945577,
+"rtf": 0.36293463194004105
+},
+{
+"reply": 13,
+"part": "core_rest",
+"text": "The drop boxes are open all night.",
+"pass": 0,
+"render_s": 0.6825566299958155,
+"audio_s": 1.7647165532879818,
+"rtf": 0.38677975152672006
+},
+{
+"reply": 5,
+"part": "exit",
+"text": "Should I put you on the list?",
+"pass": 0,
+"render_s": 0.5337180169299245,
+"audio_s": 1.2770975056689342,
+"rtf": 0.4179148534554274
+},
+{
+"reply": 12,
+"part": "core_rest",
+"text": "Color is fifty cents a page.",
+"pass": 0,
+"render_s": 0.6302762620616704,
+"audio_s": 1.7182766439909296,
+"rtf": 0.36680721015782924
+},
+{
+"reply": 13,
+"part": "exit",
+"text": "Which branch is closest to you?",
+"pass": 0,
+"render_s": 0.8207436529919505,
+"audio_s": 1.9156462585034013,
+"rtf": 0.42844217681042873
+},
+{
+"reply": -1,
+"part": "bridge",
+"text": "Let me check.",
+"pass": 0,
+"render_s": 0.4000019369414076,
+"audio_s": 0.9171882086167801,
+"rtf": 0.4361176181545707
+},
+{
+"reply": 17,
+"part": "exit",
+"text": "Is this for a nonprofit?",
+"pass": 0,
+"render_s": 0.5134433300700039,
+"audio_s": 1.4628571428571429,
+"rtf": 0.3509866514150417
+},
+{
+"reply": 22,
+"part": "head",
+"text": "Kids can get their own card at any age.",
+"pass": 0,
+"render_s": 0.8079020690638572,
+"audio_s": 2.2291156462585033,
+"rtf": 0.3624316532970795
+},
+{
+"reply": 22,
+"part": "exit",
+"text": "How old is your child?",
+"pass": 0,
+"render_s": 0.46115303598344326,
+"audio_s": 1.253877551020408,
+"rtf": 0.36778155539044144
+},
+{
+"reply": 26,
+"part": "core_rest",
+"text": "That includes movies and audiobooks.",
+"pass": 0,
+"render_s": 0.883486773003824,
+"audio_s": 2.2291156462585033,
+"rtf": 0.3963395862779606
+},
+{
+"reply": 10,
+"part": "core_rest",
+"text": "No sign up needed, just come by the children's room.",
+"pass": 0,
+"render_s": 1.2590612289495766,
+"audio_s": 3.1346938775510202,
+"rtf": 0.40165364725604985
+},
+{
+"reply": 7,
+"part": "core_rest",
+"text": "There's no wait for the digital copy.",
+"pass": 0,
+"render_s": 0.845206267083995,
+"audio_s": 2.182675736961451,
+"rtf": 0.3872340049285674
+},
+{
+"reply": 16,
+"part": "exit",
+"text": "Would you like the list of documents that work?",
+"pass": 0,
+"render_s": 0.8701336339581758,
+"audio_s": 2.3103854875283445,
+"rtf": 0.3766183776063477
+},
+{
+"reply": 21,
+"part": "core_rest",
+"text": "Appointments open on the first of the month.",
+"pass": 0,
+"render_s": 0.8720818709116429,
+"audio_s": 2.2639455782312927,
+"rtf": 0.3852044321634961
+},
+{
+"reply": 16,
+"part": "core_rest",
+"text": "Just bring a photo ID and something with your address.",
+"pass": 0,
+"render_s": 1.0965026749763638,
+"audio_s": 2.681904761904762,
+"rtf": 0.40885220480297657
+},
+{
+"reply": 7,
+"part": "head",
+"text": "We have that book as an e-book too.",
+"pass": 0,
+"render_s": 0.7415876289596781,
+"audio_s": 1.9040362811791383,
+"rtf": 0.38948187925307026
+},
+{
+"reply": 12,
+"part": "exit",
+"text": "Do you need help sending a file to the printer?",
+"pass": 0,
+"render_s": 0.9345733070513234,
+"audio_s": 2.48453514739229,
+"rtf": 0.3761562029147503
+},
+{
+"reply": 4,
+"part": "head",
+"text": "You have a fine of two dollars and forty cents.",
+"pass": 0,
+"render_s": 0.9809310090495273,
+"audio_s": 2.4380952380952383,
+"rtf": 0.40233498418047015
+},
+{
+"reply": 15,
+"part": "core_rest",
+"text": "There are no fines and nothing overdue.",
+"pass": 0,
+"render_s": 0.7732038509566337,
+"audio_s": 2.1710657596371883,
+"rtf": 0.35614022630334585
+},
+{
+"reply": 28,
+"part": "exit",
+"text": "Should I order the new card now?",
+"pass": 0,
+"render_s": 0.5899210360366851,
+"audio_s": 1.6950566893424037,
+"rtf": 0.3480243697722845
+},
+{
+"reply": 8,
+"part": "head",
+"text": "Study rooms can be booked up to a week ahead.",
+"pass": 0,
+"render_s": 0.8629739689640701,
+"audio_s": 2.449705215419501,
+"rtf": 0.3522766590576449
+},
+{
+"reply": 12,
+"part": "head",
+"text": "Printing is fifteen cents a page in black and white.",
+"pass": 0,
+"render_s": 0.9646823869552463,
+"audio_s": 2.716734693877551,
+"rtf": 0.35508891947721655
+},
+{
+"reply": 10,
+"part": "head",
+"text": "Story time for kids is Tuesday and Thursday at ten.",
+"pass": 0,
+"render_s": 1.1127833939390257,
+"audio_s": 3.0418140589569163,
+"rtf": 0.3658288680277242
+},
+{
+"reply": 26,
+"part": "head",
+"text": "You can borrow up to fifty items at a time.",
+"pass": 0,
+"render_s": 0.842764186905697,
+"audio_s": 2.461315192743764,
+"rtf": 0.3424040079833177
+},
+{
+"reply": 23,
+"part": "head",
+"text": "Late fees for children's books were removed last year.",
+"pass": 0,
+"render_s": 1.1347776890033856,
+"audio_s": 3.1927437641723357,
+"rtf": 0.3554239778767706
+},
+{
+"reply": 18,
+"part": "core_rest",
+"text": "I can order a replacement copy for the collection.",
+"pass": 0,
+"render_s": 0.9439068300416693,
+"audio_s": 2.6586848072562357,
+"rtf": 0.35502772929890164
+},
+{
+"reply": 19,
+"part": "head",
+"text": "Wi-Fi is free for everyone in the building.",
+"pass": 0,
+"render_s": 0.7722399580525234,
+"audio_s": 2.182675736961451,
+"rtf": 0.35380425272311633
+},
+{
+"reply": 29,
+"part": "exit",
+"text": "Want me to check if one is free right now?",
+"pass": 0,
+"render_s": 0.824200959992595,
+"audio_s": 2.3219954648526078,
+"rtf": 0.35495373374681094
+},
+{
+"reply": 15,
+"part": "head",
+"text": "Your account is in good standing.",
+"pass": 0,
+"render_s": 0.6751361470669508,
+"audio_s": 1.787936507936508,
+"rtf": 0.3776063322551305
+},
+{
+"reply": -1,
+"part": "bridge",
+"text": "Okay.",
+"pass": 0,
+"render_s": 0.3325013449648395,
+"audio_s": 0.7198185941043084,
+"rtf": 0.46192380648152165
+},
+{
+"reply": 3,
+"part": "core_rest",
+"text": "On Sundays it opens at noon and closes at five.",
+"pass": 0,
+"render_s": 1.1851902269991115,
+"audio_s": 3.1579138321995464,
+"rtf": 0.3753079691137754
+},
+{
+"reply": 27,
+"part": "exit",
+"text": "What email should I use?",
+"pass": 0,
+"render_s": 0.5208217420149595,
+"audio_s": 1.509297052154195,
+"rtf": 0.3450757034684452
+},
+{
+"reply": 13,
+"part": "head",
+"text": "Yes, you can return books at any branch.",
+"pass": 0,
+"render_s": 1.1608634409494698,
+"audio_s": 2.705124716553288,
+"rtf": 0.4291349059974485
+},
+{
+"reply": 24,
+"part": "core_rest",
+"text": "It won't count against your hold limit anymore.",
+"pass": 0,
+"render_s": 1.3421707620145753,
+"audio_s": 2.4729251700680273,
+"rtf": 0.5427462093313781
+},
+{
+"reply": -1,
+"part": "bridge",
+"text": "One sec.",
+"pass": 0,
+"render_s": 0.6982460530707613,
+"audio_s": 0.8359183673469388,
+"rtf": 0.8353041162223462
+},
+{
+"reply": 2,
+"part": "exit",
+"text": "Is it still the same address on Oak Street?",
+"pass": 0,
+"render_s": 1.5148728489875793,
+"audio_s": 2.414875283446712,
+"rtf": 0.6273089378037884
+},
+{
+"reply": 18,
+"part": "head",
+"text": "I'm sorry, that book is marked as lost.",
+"pass": 0,
+"render_s": 1.0770163369597867,
+"audio_s": 2.345215419501134,
+"rtf": 0.4592398327267036
+},
+{
+"reply": 19,
+"part": "exit",
+"text": "Are you having trouble connecting?",
+"pass": 0,
+"render_s": 1.0553389700362459,
+"audio_s": 1.6950566893424037,
+"rtf": 0.6225980385621581
+},
+{
+"reply": 23,
+"part": "core_rest",
+"text": "So there's nothing owed on that one.",
+"pass": 0,
+"render_s": 0.9592139960732311,
+"audio_s": 1.7414965986394557,
+"rtf": 0.5507986618076757
+},
+{
+"reply": 9,
+"part": "core_rest",
+"text": "You have two items due tomorrow.",
+"pass": 0,
+"render_s": 0.8044044240377843,
+"audio_s": 1.799546485260771,
+"rtf": 0.4470039705149482
+},
+{
+"reply": 9,
+"part": "head",
+"text": "I found your account.",
+"pass": 0,
+"render_s": 0.5368417480494827,
+"audio_s": 1.0216780045351475,
+"rtf": 0.5254510184877084
+},
+{
+"reply": 1,
+"part": "exit",
+"text": "Is there anything else checked out you'd like me to look at?",
+"pass": 0,
+"render_s": 1.2126469078939408,
+"audio_s": 2.8560544217687074,
+"rtf": 0.42458816563550233
+},
+{
+"reply": 4,
+"part": "exit",
+"text": "Would you like me to send you the payment link?",
+"pass": 0,
+"render_s": 0.7846387779572979,
+"audio_s": 2.36843537414966,
+"rtf": 0.33128992520600525
+},
+{
+"reply": 10,
+"part": "exit",
+"text": "Can I help with anything else for the kids?",
+"pass": 0,
+"render_s": 0.9234604239463806,
+"audio_s": 2.4380952380952383,
+"rtf": 0.3787630645092576
+},
+{
+"reply": 14,
+"part": "head",
+"text": "I can transfer that book to the East branch for you.",
+"pass": 0,
+"render_s": 1.0315588479861617,
+"audio_s": 2.681904761904762,
+"rtf": 0.38463664431302197
+},
+{
+"reply": 20,
+"part": "exit",
+"text": "Want to turn on due date reminders too?",
+"pass": 0,
+"render_s": 0.8503490249859169,
+"audio_s": 2.3219954648526078,
+"rtf": 0.366214765643349
+},
+{
+"reply": 17,
+"part": "core_rest",
+"text": "It's free for nonprofit groups.",
+"pass": 0,
+"render_s": 0.6884751761099324,
+"audio_s": 1.9620861678004535,
+"rtf": 0.3508893683714869
+},
+{
+"reply": 1,
+"part": "head",
+"text": "I renewed all three of your items.",
+"pass": 0,
+"render_s": 0.7862951389979571,
+"audio_s": 1.9853061224489796,
+"rtf": 0.39605737881270453
+},
+{
+"reply": 27,
+"part": "head",
+"text": "I can sign you up for the library newsletter.",
+"pass": 0,
+"render_s": 0.8877632059156895,
+"audio_s": 2.3568253968253967,
+"rtf": 0.3766775456134728
+},
+{
+"reply": 0,
+"part": "exit",
+"text": "Want me to text you the pickup hours?",
+"pass": 0,
+"render_s": 0.7074194240849465,
+"audio_s": 2.020136054421769,
+"rtf": 0.35018404950325677
+},
+{
+"reply": 3,
+"part": "exit",
+"text": "Are you planning to come in today?",
+"pass": 0,
+"render_s": 0.8400769419968128,
+"audio_s": 1.787936507936508,
+"rtf": 0.4698583748739276
+},
+{
+"reply": 17,
+"part": "head",
+"text": "The meeting room holds up to forty people.",
+"pass": 0,
+"render_s": 0.900959815015085,
+"audio_s": 2.2291156462585033,
+"rtf": 0.40417813967046357
+},
+{
+"reply": 24,
+"part": "head",
+"text": "Got it, I cancelled that hold.",
+"pass": 0,
+"render_s": 0.696785366977565,
+"audio_s": 1.9388662131519274,
+"rtf": 0.35937774471031314
+},
+{
+"reply": 21,
+"part": "exit",
+"text": "Should I add you to the reminder list?",
+"pass": 0,
+"render_s": 0.6811931149568409,
+"audio_s": 1.787936507936508,
+"rtf": 0.3809940184861592
+},
+{
+"reply": 3,
+"part": "head",
+"text": "The Main branch is open until eight tonight.",
+"pass": 0,
+"render_s": 1.4240394230000675,
+"audio_s": 2.2175056689342405,
+"rtf": 0.6421807361982879
+},
+{
+"reply": 8,
+"part": "core_rest",
+"text": "Each booking is up to two hours.",
+"pass": 0,
+"render_s": 0.7672760229324922,
+"audio_s": 1.9969160997732427,
+"rtf": 0.38423047569180263
+},
+{
+"reply": 2,
+"part": "core_rest",
+"text": "I just need to confirm your mailing address.",
+"pass": 0,
+"render_s": 0.971878053038381,
+"audio_s": 2.380045351473923,
+"rtf": 0.4083443420254631
+},
+{
+"reply": 8,
+"part": "exit",
+"text": "What day were you thinking?",
+"pass": 0,
+"render_s": 0.5722259010653943,
+"audio_s": 1.5441269841269842,
+"rtf": 0.370582152211347
+},
+{
+"reply": 14,
+"part": "core_rest",
+"text": "It usually arrives in two to three days.",
+"pass": 0,
+"render_s": 0.8953937409678474,
+"audio_s": 2.507755102040816,
+"rtf": 0.357049912983598
+},
+{
+"reply": 6,
+"part": "exit",
+"text": "Did the text come through?",
+"pass": 0,
+"render_s": 0.49194119102321565,
+"audio_s": 1.4164172335600906,
+"rtf": 0.3473137571100764
+},
+{
+"reply": -1,
+"part": "bridge",
+"text": "Got it.",
+"pass": 0,
+"render_s": 0.1899899001000449,
+"audio_s": 0.5456689342403628,
+"rtf": 0.3481779668555511
+},
+{
+"reply": 18,
+"part": "exit",
+"text": "Want me to put a hold on the replacement?",
+"pass": 0,
+"render_s": 0.7400243279989809,
+"audio_s": 1.9969160997732427,
+"rtf": 0.3705835854010158
+},
+{
+"reply": 29,
+"part": "core_rest",
+"text": "You'll need your card and a photo ID.",
+"pass": 0,
+"render_s": 0.7937916269293055,
+"audio_s": 2.020136054421769,
+"rtf": 0.39293968601363116
+},
+{
+"reply": 0,
+"part": "head",
+"text": "Your hold on that book is ready at the Main branch.",
+"pass": 0,
+"render_s": 1.03904596704524,
+"audio_s": 2.7399546485260773,
+"rtf": 0.37922013329825777
+},
+{
+"reply": 23,
+"part": "exit",
+"text": "Anything else on the account?",
+"pass": 0,
+"render_s": 0.5441381060518324,
+"audio_s": 1.5441269841269842,
+"rtf": 0.35239207114787663
+},
+{
+"reply": 9,
+"part": "exit",
+"text": "Would you like me to renew them?",
+"pass": 0,
+"render_s": 0.6015027479734272,
+"audio_s": 1.6370068027210884,
+"rtf": 0.3674405915562408
+},
+{
+"reply": 25,
+"part": "core_rest",
+"text": "Hardcovers are a dollar and paperbacks are fifty cents.",
+"pass": 0,
+"render_s": 1.0809544320218265,
+"audio_s": 2.9837641723356008,
+"rtf": 0.36227877593143964
+},
+{
+"reply": 19,
+"part": "core_rest",
+"text": "The network name is Library Guest.",
+"pass": 0,
+"render_s": 0.8172231370117515,
+"audio_s": 2.2175056689342405,
+"rtf": 0.3685326033031152
+},
+{
+"reply": 27,
+"part": "core_rest",
+"text": "It goes out once a month with events and new books.",
+"pass": 0,
+"render_s": 1.0601796730188653,
+"audio_s": 2.8908843537414968,
+"rtf": 0.3667319557929527
+},
+{
+"reply": 11,
+"part": "exit",
+"text": "Want me to make a note on your record in the meantime?",
+"pass": 0,
+"render_s": 1.079299866920337,
+"audio_s": 2.670294784580499,
+"rtf": 0.4041875350814102
+},
+{
+"reply": 20,
+"part": "core_rest",
+"text": "Text alerts will go to the new number from now on.",
+"pass": 0,
+"render_s": 1.1153528459835798,
+"audio_s": 2.7980045351473923,
+"rtf": 0.39862438819271806
+},
+{
+"reply": 15,
+"part": "exit",
+"text": "Is there something specific you were checking on?",
+"pass": 0,
+"render_s": 0.9168886840343475,
+"audio_s": 2.3336054421768706,
+"rtf": 0.3929064731607075
+},
+{
+"reply": 0,
+"part": "core_rest",
+"text": "It'll stay on the shelf for you until next Friday.",
+"pass": 0,
+"render_s": 1.1192572019062936,
+"audio_s": 2.693514739229025,
+"rtf": 0.41553780478909236
+},
+{
+"reply": 16,
+"part": "head",
+"text": "Getting a new card takes about five minutes at the desk.",
+"pass": 0,
+"render_s": 1.069818363059312,
+"audio_s": 2.948934240362812,
+"rtf": 0.362781356198601
+},
+{
+"reply": 6,
+"part": "head",
+"text": "Sure, I can reset your online PIN.",
+"pass": 0,
+"render_s": 0.9125631749629974,
+"audio_s": 2.6006349206349206,
+"rtf": 0.3509001466227346
+},
+{
+"reply": 14,
+"part": "exit",
+"text": "Should I go ahead and send it there?",
+"pass": 0,
+"render_s": 0.7030703789787367,
+"audio_s": 1.9620861678004535,
+"rtf": 0.3583279829992868
+},
+{
+"reply": 28,
+"part": "core_rest",
+"text": "Your old card number will stop working right away.",
+"pass": 0,
+"render_s": 1.2852168049430475,
+"audio_s": 2.995374149659864,
+"rtf": 0.4290672018682503
+},
+{
+"reply": 22,
+"part": "core_rest",
+"text": "A parent just has to sign the form.",
+"pass": 0,
+"render_s": 0.8897857669508085,
+"audio_s": 1.9272562358276644,
+"rtf": 0.4616852447586909
+},
+{
+"reply": 28,
+"part": "head",
+"text": "Lost cards cost one dollar to replace.",
+"pass": 0,
+"render_s": 1.051876595010981,
+"audio_s": 2.449705215419501,
+"rtf": 0.42938904991099175
+},
+{
+"reply": 11,
+"part": "core_rest",
+"text": "It can take a day to show up on your account.",
+"pass": 0,
+"render_s": 0.9270071110222489,
+"audio_s": 2.461315192743764,
+"rtf": 0.3766308003766323
+},
+{
+"reply": 20,
+"part": "head",
+"text": "I've updated your phone number.",
+"pass": 0,
+"render_s": 0.8615923849865794,
+"audio_s": 1.6950566893424037,
+"rtf": 0.5082970914210744
+}
+]
+}
