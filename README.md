@@ -33,6 +33,7 @@ Reported, not gated: the simulator predicted the reserve would cost 57 to 85 ms;
 
 ## Honest limits
 
+- An [exploratory follow-up](study9/FIRST_SENTENCE_FOLLOWUP.md) checks how consistently the first-sentence latency advantage appears across the recorded seeds.
 - One laptop, one voice, one synthetic domain, one run. Small absolute numbers (tens of milliseconds).
 - An earlier attempt the same day started by mistake at noon under heavy load (a scheduling bug in the operator's wrapper). It was stopped, set aside unread and excluded under the preregistration's interruption rule. Its receipt is kept in [study9/results/aborted/](study9/results/aborted/) for transparency. The full account is in [study9/CONTINUATION.md](study9/CONTINUATION.md).
 - The code is published exactly as it ran, including its hard-coded path to the voice model.
