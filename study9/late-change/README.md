@@ -23,3 +23,7 @@ Seeding the ordinary direct-answer WAV did not yield an exact hit for the recove
 The clock begins at typed correction submission. Playback start is Chrome's playing event. Factual cue timing adds a recognized word offset from the same WAV, matched by SHA-256 to the completed browser receipt. The two offline decoder variants both located the price cue. The smaller decoder misread a word in the cancellation condition and did not locate the exact cue. The cancellation measurements use the other decoder. The ranges show decoder disagreement. The [machine-readable receipt](receipt.json) also gives cue completion times.
 
 This is a synthetic replay with one measured run per table row, muted browser output, and two question directions. It does not establish a percentile, physical listener latency, performance with spoken corrections, or a live customer result. The next test should compare the current recovery order with a verified fact-first order while keeping the answer, interruption, and measurement clock fixed.
+
+## Verify the receipt
+
+With Python 3 and Lean 4.36.0, run `python3 verify_receipt.py` from this directory. It checks nine statements against the receipt, including zero old playback, the 409 retry outcomes, assembled playback within 300 ms, and measured assembled cues later than two seconds. Changing one old-playback count to one makes Lean reject the receipt. These checks cover arithmetic and recorded outcomes. Chrome supplied the playback observations.
