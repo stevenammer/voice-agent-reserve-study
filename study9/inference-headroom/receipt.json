@@ -1,0 +1,46 @@
+{
+  "resident_inference": {
+    "logical_cpus": 2,
+    "total_ram_mib": 11925.2,
+    "available_ram_mib": 1345.1,
+    "swap_size_mib": 0.0,
+    "model_process_rss_mib": 6423.8,
+    "before_request_cpu_nonidle_pct": 13.4,
+    "overlapping_two_second_samples_cpu_idle_pct": [
+      5,
+      2,
+      3,
+      2,
+      2,
+      7,
+      3,
+      2,
+      2
+    ]
+  },
+  "sequential_requests": [
+    {
+      "elapsed_s": 9.9,
+      "completion_tokens": 16,
+      "generation_tokens_per_s": 3.5
+    },
+    {
+      "elapsed_s": 8.842,
+      "completion_tokens": 16,
+      "generation_tokens_per_s": 4.29
+    },
+    {
+      "elapsed_s": 13.385,
+      "completion_tokens": 25,
+      "generation_tokens_per_s": 3.93
+    }
+  ],
+  "separate_workstation_snapshot": {
+    "logical_cpus": 4,
+    "available_ram_mib": 11361.1,
+    "swap_size_mib": 2048.0,
+    "swap_free_mib": 0.7,
+    "cpu_nonidle_pct": 59.7,
+    "workload": "voice regression suite"
+  }
+}
