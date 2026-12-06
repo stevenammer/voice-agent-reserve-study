@@ -1,0 +1,174 @@
+{
+  "clock": "replacement submitted via typed guest form",
+  "original_input": "stock synthesized microphone",
+  "cases": [
+    {
+      "case": "price to cancellation",
+      "condition": "live recovery",
+      "audio_source": "live",
+      "exact_cache": "miss",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 5195.1,
+      "replacement_action": "explain_terms",
+      "wav_sha256": "e5be860b5fe1fa2567b691d5519338451523dbbb17f6deff508d59d182c8217b",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 7275.1,
+          "cue_complete_ms": 10035.1
+        },
+        "tiny.en": {
+          "cue_start_ms": null,
+          "cue_complete_ms": null
+        }
+      }
+    },
+    {
+      "case": "price to cancellation",
+      "condition": "exact recovery cache",
+      "audio_source": "cache",
+      "exact_cache": "hit",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 215.1,
+      "replacement_action": "explain_terms",
+      "wav_sha256": "e5be860b5fe1fa2567b691d5519338451523dbbb17f6deff508d59d182c8217b",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 2295.1,
+          "cue_complete_ms": 5055.1
+        },
+        "tiny.en": {
+          "cue_start_ms": null,
+          "cue_complete_ms": null
+        }
+      }
+    },
+    {
+      "case": "cancellation to price",
+      "condition": "live recovery",
+      "audio_source": "live",
+      "exact_cache": "miss",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 6803.8,
+      "replacement_action": "discuss_price",
+      "wav_sha256": "286d6cc04ef50126a5886c11e7ca48611e9821bc1e6cbeecf647a21c4788447d",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 10683.8,
+          "cue_complete_ms": 11443.8
+        },
+        "tiny.en": {
+          "cue_start_ms": 10803.8,
+          "cue_complete_ms": 11703.8
+        }
+      }
+    },
+    {
+      "case": "cancellation to price",
+      "condition": "exact recovery cache",
+      "audio_source": "cache",
+      "exact_cache": "hit",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 199.5,
+      "replacement_action": "discuss_price",
+      "wav_sha256": "286d6cc04ef50126a5886c11e7ca48611e9821bc1e6cbeecf647a21c4788447d",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 4079.5,
+          "cue_complete_ms": 4839.5
+        },
+        "tiny.en": {
+          "cue_start_ms": 4199.5,
+          "cue_complete_ms": 5099.5
+        }
+      }
+    },
+    {
+      "case": "cancellation to price",
+      "condition": "authorization response delivered late",
+      "audio_source": "cache",
+      "exact_cache": "hit",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": 200,
+      "released_old_response": true,
+      "replacement_completed": true,
+      "replacement_playback_ms": 264.2,
+      "replacement_action": "discuss_price",
+      "wav_sha256": "286d6cc04ef50126a5886c11e7ca48611e9821bc1e6cbeecf647a21c4788447d",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 4144.2,
+          "cue_complete_ms": 4904.2
+        },
+        "tiny.en": {
+          "cue_start_ms": 4264.2,
+          "cue_complete_ms": 5164.2
+        }
+      }
+    },
+    {
+      "case": "price to cancellation",
+      "condition": "assembled recovery",
+      "audio_source": "assembled",
+      "exact_cache": "miss",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 237.8,
+      "replacement_action": "explain_terms",
+      "wav_sha256": "b7987105334941323f3959653a411bb016be6ba16524a0437adce5f27fb0e13c",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 2297.8,
+          "cue_complete_ms": 5057.8
+        },
+        "tiny.en": {
+          "cue_start_ms": null,
+          "cue_complete_ms": null
+        }
+      }
+    },
+    {
+      "case": "cancellation to price",
+      "condition": "assembled recovery",
+      "audio_source": "assembled",
+      "exact_cache": "miss",
+      "old_browser_plays": 0,
+      "old_lease_retry_status": 409,
+      "original_authorization_status": null,
+      "released_old_response": false,
+      "replacement_completed": true,
+      "replacement_playback_ms": 297.1,
+      "replacement_action": "discuss_price",
+      "wav_sha256": "566de97b4640fbdb2f83ae41e7481fea2feb699d7330f3b6581e11910a536282",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 4157.1,
+          "cue_complete_ms": 4917.1
+        },
+        "tiny.en": {
+          "cue_start_ms": 4297.1,
+          "cue_complete_ms": 5177.1
+        }
+      }
+    }
+  ]
+}
