@@ -1,0 +1,130 @@
+{
+  "clock": "typed correction submitted in Chrome",
+  "cases": [
+    {
+      "case": "billing-control",
+      "direction": "price \u2192 cancellation",
+      "policy": "Acknowledgment then answer",
+      "audio_source": "assembled",
+      "browser_playback_ms": 257.1,
+      "old_plays": 0,
+      "old_permission_status": 200,
+      "permission_response_delivered_late": true,
+      "old_lease_retry": 409,
+      "replacement_completed": true,
+      "wav_sha256": "b7987105334941323f3959653a411bb016be6ba16524a0437adce5f27fb0e13c",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 2317.1,
+          "cue_complete_ms": 5077.1,
+          "cashback_complete_ms": null
+        },
+        "tiny.en": {
+          "cue_start_ms": null,
+          "cue_complete_ms": null,
+          "cashback_complete_ms": null
+        }
+      }
+    },
+    {
+      "case": "billing-fact",
+      "direction": "price \u2192 cancellation",
+      "policy": "Answer alone",
+      "audio_source": "cache",
+      "browser_playback_ms": 241.2,
+      "old_plays": 0,
+      "old_permission_status": 200,
+      "permission_response_delivered_late": true,
+      "old_lease_retry": 409,
+      "replacement_completed": true,
+      "wav_sha256": "f226092bd81e21b85db8cd5b85317ca466eae4f9ec7a4608a149a18865d71f4f",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 461.2,
+          "cue_complete_ms": 3241.2,
+          "cashback_complete_ms": null
+        },
+        "tiny.en": {
+          "cue_start_ms": 741.2,
+          "cue_complete_ms": 3421.2,
+          "cashback_complete_ms": null
+        }
+      }
+    },
+    {
+      "case": "refund-control",
+      "direction": "cancellation \u2192 price",
+      "policy": "Acknowledgment then answer",
+      "audio_source": "assembled",
+      "browser_playback_ms": 299.9,
+      "old_plays": 0,
+      "old_permission_status": 200,
+      "permission_response_delivered_late": true,
+      "old_lease_retry": 409,
+      "replacement_completed": true,
+      "wav_sha256": "566de97b4640fbdb2f83ae41e7481fea2feb699d7330f3b6581e11910a536282",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 4159.9,
+          "cue_complete_ms": 4919.9,
+          "cashback_complete_ms": 9519.9
+        },
+        "tiny.en": {
+          "cue_start_ms": 4299.9,
+          "cue_complete_ms": 5179.9,
+          "cashback_complete_ms": 9859.9
+        }
+      }
+    },
+    {
+      "case": "refund-fact",
+      "direction": "cancellation \u2192 price",
+      "policy": "Answer alone",
+      "audio_source": "cache",
+      "browser_playback_ms": 232.3,
+      "old_plays": 0,
+      "old_permission_status": 200,
+      "permission_response_delivered_late": true,
+      "old_lease_retry": 409,
+      "replacement_completed": true,
+      "wav_sha256": "9966acbf1a48553f1b83d07c6654e07c04d1e6a0b6b762acc757a7c067fd60f1",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 2232.3,
+          "cue_complete_ms": 2992.3,
+          "cashback_complete_ms": 7572.3
+        },
+        "tiny.en": {
+          "cue_start_ms": 2372.3,
+          "cue_complete_ms": 3272.3,
+          "cashback_complete_ms": 7992.3
+        }
+      }
+    },
+    {
+      "case": "refund-amount",
+      "direction": "cancellation \u2192 price",
+      "policy": "Answer alone, amount first",
+      "audio_source": "cache",
+      "browser_playback_ms": 203.8,
+      "old_plays": 0,
+      "old_permission_status": 200,
+      "permission_response_delivered_late": true,
+      "old_lease_retry": 409,
+      "replacement_completed": true,
+      "wav_sha256": "f124451956f46a4885522993a6b6238a8e5f7543722653877fb77ab58991e208",
+      "decoders": {
+        "base.en": {
+          "cue_start_ms": 523.8,
+          "cue_complete_ms": 1323.8,
+          "cashback_complete_ms": 8183.8
+        },
+        "tiny.en": {
+          "cue_start_ms": 663.8,
+          "cue_complete_ms": 1603.8,
+          "cashback_complete_ms": 8563.8
+        }
+      }
+    }
+  ]
+}
