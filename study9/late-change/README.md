@@ -27,3 +27,7 @@ This is a synthetic replay with one measured run per table row, muted browser ou
 ## Verify the receipt
 
 With Python 3 and Lean 4.36.0, run `python3 verify_receipt.py` from this directory. It checks nine statements against the receipt, including zero old playback, the 409 retry outcomes, assembled playback within 300 ms, and measured assembled cues later than two seconds. Changing one old-playback count to one makes Lean reject the receipt. These checks cover arithmetic and recorded outcomes. Chrome supplied the playback observations.
+
+## Application test follow-up
+
+The Node suite passed 846 tests. The first Python voice suite run passed 161 of 162. The one refusal was a price clip whose round-trip transcription missed the required “timeshare presentation” phrase. While investigating, we found that a listener could reuse another decoder beam setting's cache identity when both used the same model file. A focused regression failed on the earlier code and passed with the model path, model name, and beam size in the identity key. The full Python rerun passed all 163 tests, including the earlier price case. The round-trip checks stayed enabled. The browser measurements above preceded this follow-up fix.
