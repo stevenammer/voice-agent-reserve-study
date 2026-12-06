@@ -1,0 +1,31 @@
+{
+  "staged_native_source_revision": "1930ced0da8e831ff9606d4b1e43c069d0e9cd11",
+  "suite": {
+    "suites": 57,
+    "passed": 542,
+    "failed": 0
+  },
+  "separate_acceptance": {
+    "passed": 1,
+    "failed": 0
+  },
+  "simulated_thread_screen": {
+    "passed": 1,
+    "failed": 0,
+    "storage": "SQLite"
+  },
+  "rejected_code_mutations": [
+    "approval-denied",
+    "old-revision",
+    "unsafe-budget-equality",
+    "substituted-displayed-text",
+    "ordinary-promotion-bypass"
+  ],
+  "rejected_lean_mutations": [
+    "revision",
+    "source",
+    "text",
+    "budget"
+  ],
+  "android_device_verified": false
+}
