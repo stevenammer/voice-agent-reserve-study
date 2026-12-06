@@ -2,6 +2,8 @@
 
 Does keeping one speech worker in reserve make a voice AI answer callers faster on a cheap laptop? We wrote the pass and fail rules down first, then ran it on real hardware.
 
+[Hear what prerendering changes](study9/voice_demo/README.md) in a 35-second audio demo.
+
 [Time to the first useful answer](study9/first_useful/README.md) connects the voice experiments, adds a reproducible timing replay, and checks the bridge math in Lean.
 
 ## The answer, at a glance
