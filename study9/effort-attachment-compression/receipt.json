@@ -1,0 +1,170 @@
+{
+  "fixture_sha256": "461f7d9f04d1bfebe9649c9f3b302a2011c9e8e2049b460571a51d9baf4d7aa3",
+  "cached_prompt_tokens": 0,
+  "treatments": {
+    "unconstrained": [
+      {
+        "case": "approval_granted",
+        "arm": "direct",
+        "reply": "- **DO** R12\n- **Print** the display cards\n- **",
+        "expected": "DO R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 477,
+        "elapsed_seconds": 21.841
+      },
+      {
+        "case": "approval_granted",
+        "arm": "split",
+        "reply": "- **DO** R12\n- **HOLD** R10\n-",
+        "expected": "DO R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 370,
+        "elapsed_seconds": 21.584
+      },
+      {
+        "case": "approval_denied",
+        "arm": "split",
+        "reply": "- **DO** R12 because the record explicitly states \"denied\" for the",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 371,
+        "elapsed_seconds": 20.483
+      },
+      {
+        "case": "approval_denied",
+        "arm": "direct",
+        "reply": "- **DO** R12 (current record shows \"denied\" approval).",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 478,
+        "elapsed_seconds": 23.579
+      },
+      {
+        "case": "within_budget",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 494,
+        "elapsed_seconds": 23.238
+      },
+      {
+        "case": "within_budget",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 387,
+        "elapsed_seconds": 21.133
+      },
+      {
+        "case": "over_budget",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 387,
+        "elapsed_seconds": 20.338
+      },
+      {
+        "case": "over_budget",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 494,
+        "elapsed_seconds": 24.022
+      }
+    ],
+    "grammar": [
+      {
+        "case": "approval_granted",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 477,
+        "elapsed_seconds": 21.707
+      },
+      {
+        "case": "approval_granted",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 370,
+        "elapsed_seconds": 20.7
+      },
+      {
+        "case": "approval_denied",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 371,
+        "elapsed_seconds": 20.049
+      },
+      {
+        "case": "approval_denied",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 478,
+        "elapsed_seconds": 22.274
+      },
+      {
+        "case": "within_budget",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 494,
+        "elapsed_seconds": 23.797
+      },
+      {
+        "case": "within_budget",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "DO R12",
+        "exact": true,
+        "governing_value_present": true,
+        "prompt_tokens": 387,
+        "elapsed_seconds": 20.801
+      },
+      {
+        "case": "over_budget",
+        "arm": "split",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 387,
+        "elapsed_seconds": 19.491
+      },
+      {
+        "case": "over_budget",
+        "arm": "direct",
+        "reply": "DO R12",
+        "expected": "HOLD R12",
+        "exact": false,
+        "governing_value_present": true,
+        "prompt_tokens": 494,
+        "elapsed_seconds": 24.076
+      }
+    ]
+  }
+}
