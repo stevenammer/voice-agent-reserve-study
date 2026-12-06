@@ -1,0 +1,28 @@
+{
+  "scope": "three single-turn synthetic smoke checks",
+  "semantic_accuracy_measured": false,
+  "timings": [
+    {
+      "condition": "cold cache, normal path",
+      "speech_end_to_browser_playing_ms": 9401.3,
+      "asset_cache": "miss",
+      "asset_source": "live"
+    },
+    {
+      "condition": "warm cache, normal path",
+      "speech_end_to_browser_playing_ms": 1862.6,
+      "asset_cache": "hit",
+      "asset_source": "cache"
+    },
+    {
+      "condition": "warm cache, latency-demo path",
+      "speech_end_to_browser_playing_ms": 1989.9,
+      "asset_cache": "hit",
+      "asset_source": "cache"
+    }
+  ],
+  "http_offer_change_windows_passed": 3,
+  "focused_node_tests_passed": 58,
+  "python_harness_tests_passed": 7,
+  "offer_binding_removal_rejected": true
+}
