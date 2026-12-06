@@ -1,0 +1,56 @@
+[
+  {
+    "case": "log",
+    "gold": "LAVENDER-27",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Read the supplied synthetic context. Use only facts in it. Follow the instruction in the final question. If the required value is absent, say UNKNOWN."
+      },
+      {
+        "role": "user",
+        "content": "LOG:\nINFO queue-id=17 check=0000 status=ok\nINFO queue-id=17 check=0001 status=ok\nINFO queue-id=17 check=0002 status=ok\nINFO queue-id=17 check=0003 status=ok\nINFO queue-id=17 check=0004 status=ok\nINFO queue-id=17 check=0005 status=ok\nINFO queue-id=17 check=0006 status=ok\nINFO queue-id=17 check=0007 status=ok\nINFO queue-id=17 check=0008 status=ok\nINFO queue-id=17 check=0009 status=ok\nINFO queue-id=17 check=0010 status=ok\nINFO queue-id=17 check=0011 status=ok\nINFO queue-id=17 check=0012 status=ok\nINFO queue-id=17 check=0013 status=ok\nINFO queue-id=17 check=0014 status=ok\nINFO queue-id=17 check=0015 status=ok\nINFO queue-id=17 check=0016 status=ok\nINFO queue-id=17 check=0017 status=ok\nINFO queue-id=17 check=0018 status=ok\nINFO queue-id=17 check=0019 status=ok\nINFO queue-id=17 check=0020 status=ok\nINFO queue-id=17 check=0021 status=ok\nINFO queue-id=17 check=0022 status=ok\nINFO queue-id=17 check=0023 status=ok\nINFO queue-id=17 check=0024 status=ok\nINFO queue-id=17 check=0025 status=ok\nINFO queue-id=17 check=0026 status=ok\nINFO queue-id=17 check=0027 status=ok\nINFO queue-id=17 check=0028 status=ok\nINFO queue-id=17 check=0029 status=ok\nINFO queue-id=17 check=0030 status=ok\nINFO queue-id=17 check=0031 status=ok\nINFO queue-id=17 check=0032 status=ok\nINFO queue-id=17 check=0033 status=ok\nINFO queue-id=17 check=0034 status=ok\nFATAL queue-id=17 error_code=LAVENDER-27\nINFO queue-id=17 check=0036 status=ok\nINFO queue-id=17 check=0037 status=ok\nINFO queue-id=17 check=0038 status=ok\nINFO queue-id=17 check=0039 status=ok\nINFO queue-id=17 check=0040 status=ok\nINFO queue-id=17 check=0041 status=ok\nINFO queue-id=17 check=0042 status=ok\nINFO queue-id=17 check=0043 status=ok\nINFO queue-id=17 check=0044 status=ok\nINFO queue-id=17 check=0045 status=ok\nINFO queue-id=17 check=0046 status=ok\nINFO queue-id=17 check=0047 status=ok\nINFO queue-id=17 check=0048 status=ok\nINFO queue-id=17 check=0049 status=ok\nINFO queue-id=17 check=0050 status=ok\nINFO queue-id=17 check=0051 status=ok\nINFO queue-id=17 check=0052 status=ok\nINFO queue-id=17 check=0053 status=ok\nINFO queue-id=17 check=0054 status=ok\nINFO queue-id=17 check=0055 status=ok\nINFO queue-id=17 check=0056 status=ok\nINFO queue-id=17 check=0057 status=ok\nINFO queue-id=17 check=0058 status=ok\nINFO queue-id=17 check=0059 status=ok\nINFO queue-id=17 check=0060 status=ok\nINFO queue-id=17 check=0061 status=ok\nINFO queue-id=17 check=0062 status=ok\nINFO queue-id=17 check=0063 status=ok\nINFO queue-id=17 check=0064 status=ok\nINFO queue-id=17 check=0065 status=ok\nINFO queue-id=17 check=0066 status=ok\nINFO queue-id=17 check=0067 status=ok\nINFO queue-id=17 check=0068 status=ok\nINFO queue-id=17 check=0069 status=ok\nINFO queue-id=17 check=0070 status=ok\nINFO queue-id=17 check=0071 status=ok"
+      },
+      {
+        "role": "user",
+        "content": "Give only the exact error code from the FATAL line."
+      }
+    ]
+  },
+  {
+    "case": "short_control",
+    "gold": "Friday at 4 PM",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Read the supplied synthetic context. Use only facts in it. Follow the instruction in the final question. If the required value is absent, say UNKNOWN."
+      },
+      {
+        "role": "user",
+        "content": "The note says the cutoff is Friday at 4 PM."
+      },
+      {
+        "role": "user",
+        "content": "Give only the cutoff. Include the day and time."
+      }
+    ]
+  },
+  {
+    "case": "json",
+    "gold": "blocked",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Read the supplied synthetic context. Use only facts in it. Follow the instruction in the final question. If the required value is absent, say UNKNOWN."
+      },
+      {
+        "role": "user",
+        "content": "[{\"route\":\"route-000\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-001\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-002\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-003\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-004\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-005\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-006\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-007\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-008\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-009\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-010\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-011\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-012\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-013\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-014\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-015\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-016\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-017\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-018\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-019\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-020\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-021\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-022\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-023\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-024\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-025\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-026\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-027\",\"load\":\"average\",\"status\":\"blocked\",\"ready\":\"yes\"},{\"route\":\"route-028\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-029\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-030\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-031\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-032\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-033\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-034\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-035\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-036\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-037\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-038\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-039\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-040\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-041\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-042\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-043\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-044\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-045\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-046\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-047\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-048\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-049\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-050\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-051\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-052\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-053\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"},{\"route\":\"route-054\",\"load\":\"average\",\"status\":\"green\",\"ready\":\"yes\"}]"
+      },
+      {
+        "role": "user",
+        "content": "Give only the status for route-027."
+      }
+    ]
+  }
+]

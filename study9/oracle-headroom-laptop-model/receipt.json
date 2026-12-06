@@ -1,0 +1,73 @@
+{
+  "model": "Qwen3.5-2B Q4_K_M",
+  "laptop_cpu_threads": 2,
+  "oracle_headroom": "0.45.0",
+  "requests": [
+    {
+      "case": "log",
+      "expected": "LAVENDER-27",
+      "direct": {
+        "laptop_prompt_tokens": 1218,
+        "end_to_end_seconds": 57.3651,
+        "laptop_inference_seconds": 57.365,
+        "oracle_round_trip_seconds": 0.0,
+        "compression_seconds": null,
+        "answer": "LAVENDER-27",
+        "exact_answer": true
+      },
+      "split": {
+        "laptop_prompt_tokens": 226,
+        "end_to_end_seconds": 13.1903,
+        "laptop_inference_seconds": 11.6437,
+        "oracle_round_trip_seconds": 1.5465,
+        "compression_seconds": 0.5761,
+        "answer": "LAVENDER-27",
+        "exact_answer": true
+      }
+    },
+    {
+      "case": "short_control",
+      "expected": "Friday at 4 PM",
+      "direct": {
+        "laptop_prompt_tokens": 75,
+        "end_to_end_seconds": 5.1288,
+        "laptop_inference_seconds": 5.1288,
+        "oracle_round_trip_seconds": 0.0,
+        "compression_seconds": null,
+        "answer": "Friday at 4 PM",
+        "exact_answer": true
+      },
+      "split": {
+        "laptop_prompt_tokens": 75,
+        "end_to_end_seconds": 6.5307,
+        "laptop_inference_seconds": 4.889,
+        "oracle_round_trip_seconds": 1.6416,
+        "compression_seconds": 0.5552,
+        "answer": "Friday at 4 PM",
+        "exact_answer": true
+      }
+    },
+    {
+      "case": "json",
+      "expected": "blocked",
+      "direct": {
+        "laptop_prompt_tokens": 1166,
+        "end_to_end_seconds": 57.5701,
+        "laptop_inference_seconds": 57.57,
+        "oracle_round_trip_seconds": 0.0,
+        "compression_seconds": null,
+        "answer": "blocked",
+        "exact_answer": true
+      },
+      "split": {
+        "laptop_prompt_tokens": 740,
+        "end_to_end_seconds": 38.4986,
+        "laptop_inference_seconds": 34.8259,
+        "oracle_round_trip_seconds": 3.6725,
+        "compression_seconds": 1.229,
+        "answer": "blocked",
+        "exact_answer": true
+      }
+    }
+  ]
+}
