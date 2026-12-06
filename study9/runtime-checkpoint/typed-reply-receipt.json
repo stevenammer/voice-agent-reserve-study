@@ -1,0 +1,52 @@
+{
+  "scope": "one observation per condition and synthetic case",
+  "condition_order": [
+    "billing normal miss",
+    "billing latency-demo miss",
+    "refund latency-demo miss",
+    "refund normal miss",
+    "refund normal hit",
+    "billing normal hit"
+  ],
+  "semantic_accuracy_measured": false,
+  "rows": [
+    {
+      "case": "billing",
+      "condition": "normal miss",
+      "reply_type": "discuss_price",
+      "speech_end_to_browser_playing_ms": 7505.9
+    },
+    {
+      "case": "billing",
+      "condition": "latency-demo miss",
+      "reply_type": "discuss_price",
+      "speech_end_to_browser_playing_ms": 7938.9
+    },
+    {
+      "case": "billing",
+      "condition": "normal hit",
+      "reply_type": "discuss_price",
+      "speech_end_to_browser_playing_ms": 1817.2
+    },
+    {
+      "case": "refund",
+      "condition": "normal miss",
+      "reply_type": "explain_terms",
+      "speech_end_to_browser_playing_ms": 6339.4
+    },
+    {
+      "case": "refund",
+      "condition": "latency-demo miss",
+      "reply_type": "explain_terms",
+      "speech_end_to_browser_playing_ms": 6444.3
+    },
+    {
+      "case": "refund",
+      "condition": "normal hit",
+      "reply_type": "explain_terms",
+      "speech_end_to_browser_playing_ms": 1783.1
+    }
+  ],
+  "full_node_suite_passed": 845,
+  "harness_tests_passed": 8
+}
