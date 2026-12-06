@@ -1,0 +1,136 @@
+{
+  "method": "Normal-speed Chrome playback, hash-checked WAV, completed receipt and two offline word-timestamp alarms.",
+  "experimental_unit": "one fabricated question per case and wording",
+  "cases": [
+    {
+      "case": "billing",
+      "wording": "original",
+      "asset": "hit",
+      "wav_sha256": "9966acbf1a48553f1b83d07c6654e07c04d1e6a0b6b762acc757a7c067fd60f1",
+      "wav_duration_ms": 12388,
+      "browser_ms": 1825.8,
+      "reply_type": "discuss_price",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 2000.0,
+          "cue_end_offset_ms": 2760.0,
+          "matched": "is 249"
+        },
+        "tiny.en": {
+          "cue_offset_ms": 2140.0,
+          "cue_end_offset_ms": 3040.0,
+          "matched": "is 249"
+        }
+      }
+    },
+    {
+      "case": "billing",
+      "wording": "original",
+      "asset": "miss",
+      "wav_sha256": "9966acbf1a48553f1b83d07c6654e07c04d1e6a0b6b762acc757a7c067fd60f1",
+      "wav_duration_ms": 12388,
+      "browser_ms": 7598,
+      "reply_type": "discuss_price",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 2000.0,
+          "cue_end_offset_ms": 2760.0,
+          "matched": "is 249"
+        },
+        "tiny.en": {
+          "cue_offset_ms": 2140.0,
+          "cue_end_offset_ms": 3040.0,
+          "matched": "is 249"
+        }
+      }
+    },
+    {
+      "case": "cancellation",
+      "wording": "original",
+      "asset": "hit",
+      "wav_sha256": "f226092bd81e21b85db8cd5b85317ca466eae4f9ec7a4608a149a18865d71f4f",
+      "wav_duration_ms": 5770,
+      "browser_ms": 1747.0,
+      "reply_type": "explain_terms",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 220.0,
+          "cue_end_offset_ms": 3000.0,
+          "matched": "cancel at no charge up to 14 days before arrival"
+        },
+        "tiny.en": {
+          "cue_offset_ms": 500.0,
+          "cue_end_offset_ms": 3180.0,
+          "matched": "cancel at no charge up to 14 days before arrival"
+        }
+      }
+    },
+    {
+      "case": "cancellation",
+      "wording": "original",
+      "asset": "miss",
+      "wav_sha256": "f226092bd81e21b85db8cd5b85317ca466eae4f9ec7a4608a149a18865d71f4f",
+      "wav_duration_ms": 5770,
+      "browser_ms": 5747.2,
+      "reply_type": "explain_terms",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 220.0,
+          "cue_end_offset_ms": 3000.0,
+          "matched": "cancel at no charge up to 14 days before arrival"
+        },
+        "tiny.en": {
+          "cue_offset_ms": 500.0,
+          "cue_end_offset_ms": 3180.0,
+          "matched": "cancel at no charge up to 14 days before arrival"
+        }
+      }
+    },
+    {
+      "case": "billing",
+      "wording": "price-first",
+      "asset": "hit",
+      "wav_sha256": "f124451956f46a4885522993a6b6238a8e5f7543722653877fb77ab58991e208",
+      "wav_duration_ms": 13003,
+      "browser_ms": 1765.8,
+      "reply_type": "discuss_price",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 320.0,
+          "cue_end_offset_ms": 1120.0,
+          "matched": "is 249",
+          "attendance_condition_detected": true
+        },
+        "tiny.en": {
+          "cue_offset_ms": 460.0,
+          "cue_end_offset_ms": 1400.0,
+          "matched": "is 249",
+          "attendance_condition_detected": true
+        }
+      }
+    },
+    {
+      "case": "billing",
+      "wording": "price-first",
+      "asset": "miss",
+      "wav_sha256": "f124451956f46a4885522993a6b6238a8e5f7543722653877fb77ab58991e208",
+      "wav_duration_ms": 13003,
+      "browser_ms": 7378.5,
+      "reply_type": "discuss_price",
+      "decoders": {
+        "base.en": {
+          "cue_offset_ms": 320.0,
+          "cue_end_offset_ms": 1120.0,
+          "matched": "is 249",
+          "attendance_condition_detected": true
+        },
+        "tiny.en": {
+          "cue_offset_ms": 460.0,
+          "cue_end_offset_ms": 1400.0,
+          "matched": "is 249",
+          "attendance_condition_detected": true
+        }
+      }
+    }
+  ]
+}
