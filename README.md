@@ -1,5 +1,7 @@
 # Voice agent reserve study
 
+New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
+
 Does keeping one speech worker in reserve make a voice AI answer callers faster on a cheap laptop? We wrote the pass and fail rules down first, then ran it on real hardware.
 
 [Hear what prerendering changes](study9/voice_demo/README.md) in a 35-second audio demo.
@@ -64,3 +66,7 @@ Run the hardware study yourself: install `piper-tts` and `onnxruntime`, download
 - `sim.py`, `policies.py`, `study2/`, `study3/`, `study5/`, `study7/`: the earlier simulator and policy code this study builds on, plus the measured speech-timing tables for the synthetic library replies.
 
 MIT licensed. Built with AI coding agents under rules written before the run, and checked by an independent re-analysis.
+
+## More of my work
+
+This is one of ten public projects. The [field guide to my profile](https://github.com/stevenammer/stevenammer/blob/main/FIELD_GUIDE.md) shows how they fit together.
