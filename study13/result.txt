@@ -1,0 +1,16 @@
+
+machine-a: Intel(R) Xeon(R) CPU @ 2.20GHz, 4 processors, 30 seeds, 5530 turns each way, 22 callers
+  p95 wait, first minus whole: +395 ms (-62 to +888)
+
+machine-b: Intel(R) Xeon(R) CPU @ 2.20GHz, 4 processors, 30 seeds, 5474 turns each way, 22 callers
+  p95 wait, first minus whole: +47 ms (-41 to +141)
+
+COUNTED: 60 seeds from 2 machine(s)
+  whole p95 wait 1486 ms | mean wait 827 | mean extra 145 | silence inside replies 51 | speech work 18864 s | all 3 busy 90%
+  first p95 wait 1709 ms | mean wait 862 | mean extra 180 | silence inside replies 73 | speech work 18110 s | all 3 busy 87%
+  p95 wait: +223 ms (-25 to +494)
+  mean extra wait: +35 ms (-11 to +85)
+  silence inside replies: +22 ms (+5 to +39)
+  seeds where first was faster at p95: 18 of 60
+
+Main question: CAN'T TELL

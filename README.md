@@ -1,6 +1,6 @@
 # Voice agent reserve study
 
-**Newer:** [Study 11](study11/README.md) finds one sentence is enough at usual speed and 2x slower, and two from about 4x slower in the simulator.
+**Newer:** [Study 13](study13/README.md) couldn't tell whether preparing only the first sentence cuts slow waits on busy machines. [Study 11](study11/README.md) finds one sentence is enough at usual speed and 2x slower, and two from about 4x slower in the simulator.
 
 New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
 

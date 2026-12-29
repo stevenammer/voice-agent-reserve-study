@@ -1,0 +1,16 @@
+
+machine-a: Intel(R) Xeon(R) CPU @ 2.20GHz, 4 processors, 30 seeds, 2609 turns each way, NOT LOADED ENOUGH
+  p95 wait, first minus whole: +0 ms (-58 to +0)
+
+machine-b: Intel(R) Xeon(R) CPU @ 2.20GHz, 4 processors, 30 seeds, 2626 turns each way, NOT LOADED ENOUGH
+  p95 wait, first minus whole: +0 ms (-0 to +0)
+
+COUNTED: 60 seeds from 2 machine(s)
+  whole p95 wait 906 ms | mean wait 698 | mean extra 2 | silence inside replies -0 | speech work 16030 s | all 3 busy 88%
+  first p95 wait 906 ms | mean wait 696 | mean extra 0 | silence inside replies -0 | speech work 12317 s | all 3 busy 71%
+  p95 wait: +0 ms (-41 to +0)
+  mean extra wait: -2 ms (-3 to -1)
+  silence inside replies: -0 ms (-0 to +0)
+  seeds where first was faster at p95: 6 of 60
+
+Main question: NOT LOADED ENOUGH, unanswered

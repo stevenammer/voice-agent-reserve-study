@@ -1,0 +1,5 @@
+p95 wait, first minus whole: +223 ms (-32 to +504)
+seed by seed: p95 lower with first in 20, the same in 11, higher in 29 of 60; middle seed +0 ms, range -2319 to +3061
+average extra wait by seed: whole replies middle 64 ms, highest 707; first sentence middle 73 ms, highest 1071
+five seeds that hurt first most: [('machine-a', 13517, 3061, 'whole', 155, 'first', 1071), ('machine-a', 13525, 1639, 'whole', 43, 'first', 441), ('machine-a', 13503, 1583, 'whole', 34, 'first', 495), ('machine-a', 13519, 958, 'whole', 244, 'first', 634), ('machine-a', 13513, 753, 'whole', 203, 'first', 442)]
+first ran first: 30 mean gap 281 | ran second: 30 mean gap -26

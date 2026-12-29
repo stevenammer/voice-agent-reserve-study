@@ -1,5 +1,7 @@
 # Do first-sentence replies improve slow responses?
 
+December 29, 2026: The planned test has now been run and [couldn't tell](../study13/README.md).
+
 In the recorded Study 9 hardware runs, the 95th-percentile time to the first substantive sentence fell by about 117 ms with first-sentence speculation, with or without a reserved worker. The pooled result held after dropping any one seed pair. First-sentence speculation had a lower episode-level 95th percentile in 15 of the 20 seed pairs under each worker policy.
 
 | Reserved worker | Whole reply p95 | First sentence p95 | Change | Paired 95% bootstrap interval | Change across single-seed omissions |
