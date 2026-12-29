@@ -8,6 +8,8 @@ Study 8's real N100 replication failed both gates. Mean extra wait was 18.70% hi
 
 The simulator repair from `0adec68` passes the time-scaling and counterexample regressions on this validation branch. The original failed run remains part of the record. The reservation Lean files at `0f15048` compiled in Lean 4.36.0 with standard axioms. The reachable-state invariant bounds how many workers are speculating. The blocking lemma bounds the residual duration of an identified speculative blocker. In a counterfactual comparing a tagged job with and without speculation, EDF can reorder later needed jobs. For example, with one worker busy for two more ticks, an earlier-deadline job arriving a tick later can start ahead of the waiting tagged job when the worker frees. Its full duration can then add to the tagged job's delay. Keep the formal branch in review until the prose and intended theorem agree.
 
+Update, December 29, 2026: The [reservation model and proof](https://github.com/stevenammer/scheduling-experiments/blob/main/speculative-preparation/theory/RESERVATION_LEAN.md) are in the scheduling repository.
+
 ## Freeze before a measurement
 
 The [preregistration](PREREGISTRATION_STUDY9.md) remains the controlling design. The driver fixes twenty seeds and rotates the four policies equally across run positions. It uses the tuned values and the three-worker real harness. The analyzer refuses incomplete, duplicate, interrupted, or simulator receipts. H1 compares the full-occupancy share for both policies. H2 uses the upper end of the paired 95% interval for absolute mean extra wait in seconds. H3 uses the upper end for the relative change and records an undefined result if a bootstrap draw or baseline has zero wait. Both intervals use 2,000 paired draws with a fixed analysis seed. No runs or samples are replaced. The simulator uses solo render times and estimates the cost of having less speculation. It cannot test the real interference mechanism.
@@ -33,6 +35,8 @@ The frozen harness in `d4f4a26` produced [sim9-cost.json](results/sim9-cost.json
 | First sentence | 70.29 ms | 127.05 ms | +56.76 ms |
 
 All 24 Python tests passed. The modeled cost provides the comparison for the real N100 test. The real test has no result yet. The 11:19 a.m. Eastern preflight had one- and five-minute load of 1.60 and 2.15 against the quiet limit of 1.
+
+Update, December 29, 2026: The hardware run finished December 2. Its [analysis](results/real9-analysis.txt) and the results are below.
 
 The separate 30-job placement run recorded 1,777 predicted seconds for the exact two-lane schedule against 1,964 for the fastest-valid greedy baseline. It validated both optimizer objectives and the layer DP against exhaustive small cases, with seven tests passing. The fixture leaves Oracle unavailable. Neither experiment establishes a change to voice-agent production or any physical pooled-compute capacity.
 

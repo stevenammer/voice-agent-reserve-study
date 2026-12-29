@@ -7,7 +7,7 @@ In the recorded Study 9 hardware runs, the 95th-percentile time to the first sub
 | No | 1,023 ms | 906 ms | −118 ms | −269 to −36 ms | −129 to −70 ms |
 | Yes | 1,022 ms | 906 ms | −117 ms | −180 to −28 ms | −125 to −80 ms |
 
-Each comparison uses the same 20 seeds and 1,717 turns per policy. Latency starts when the caller stops speaking and includes the opening bridge. The script pools turns to compute each policy's p95 and resamples whole matched seed pairs 2,000 times. Negative changes favor first-sentence speculation.
+Each comparison uses the same 20 seeds and 1,717 turns per policy. Latency starts when the caller stops speaking and includes the opening bridge. The script pools turns to compute each policy's p95 and resamples whole matched seed pairs 2,000 times. Negative changes favor first-sentence speculation. The changes are calculated before rounding the displayed endpoints, using the values in the [analysis](results/real9-analysis.txt).
 
 This is an exploratory reanalysis of the existing receipt. The Study 9 summary already reported the pooled p95 comparison. This follow-up adds paired uncertainty and checks how sensitive the result is to individual seeds. Study 8's preregistered mean extra-wait comparison was inconclusive. A fresh hardware run with p95 chosen in advance would test whether the tail-latency result repeats.
 

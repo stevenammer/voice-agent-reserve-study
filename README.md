@@ -27,6 +27,8 @@ A voice agent turns each reply into speech with three one-thread Piper workers o
 - **Hardware:** real. Real Piper text-to-speech (the public `en_US-lessac-medium` voice) rendering on the laptop's CPU while scripted callers talk on a timer.
 - **Design:** four setups (whole or first sentence, with or without the reserve), 20 fresh seeds each, 10 calls per run, order rotated per seed (Latin square). 80 runs total. Nothing else heavy ran on the machine: scheduled jobs were paused, and a preflight required the 1- and 5-minute load to be at or below 1 before starting.
 
+Update, December 29, 2026: The preregistration cites `theory/RESERVATION.md`, which is in the [scheduling repository](https://github.com/stevenammer/scheduling-experiments/blob/main/speculative-preparation/theory/RESERVATION.md).
+
 ## The rules, written before the run
 
 From [the preregistration](study9/PREREGISTRATION_STUDY9.md):
