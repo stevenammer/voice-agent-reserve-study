@@ -6,7 +6,8 @@ with gzip.open(H / 'test.json.gz', 'rt') as f: D = json.load(f)
 mean = lambda v: sum(v) / len(v)
 def row(speed, way):
     r = [x for x in D if x['slow'] == speed and x['way'] == way]
-    start, every = 1000 * mean([mean(x['first']) for x in r]), 1000 * mean([mean(x['quiet']) for x in r])
+    # every reply counts the same, as in the main table
+    start, every = 1000 * mean([v for x in r for v in x['first']]), 1000 * mean([v for x in r for v in x['quiet']])
     return start, every - start, every
 def table():
     out = ['| Voice speed | Just enough: before it starts | Just enough: pauses inside | Higher bar: before it starts | Higher bar: pauses inside |', '| --- | ---: | ---: | ---: | ---: |']
