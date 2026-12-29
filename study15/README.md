@@ -16,6 +16,20 @@ Silence per reply in milliseconds. Lower is better. The last column is higher ba
 | 4x | 1194 | 1001 | 974 | 913 | -61 (-85 to -38) |
 | 5x | 1893 | 1448 | 1435 | 1387 | -48 (-79 to -15) |
 
+## Where the silence went
+
+**The higher bar starts sooner but pauses more inside the reply.** At the slowest voice, a reply starts 383 ms sooner than with just enough. Then it adds 339 ms of pauses between sentences. Most of the win moves the wait and doesn't remove it. Silence per reply in milliseconds:
+
+| Voice speed | Just enough: before it starts | Just enough: pauses inside | Higher bar: before it starts | Higher bar: pauses inside |
+| --- | ---: | ---: | ---: | ---: |
+| 1x | 78 | 0 | 73 | 0 |
+| 2x | 243 | 7 | 234 | 4 |
+| 3x | 507 | 38 | 439 | 90 |
+| 4x | 911 | 44 | 711 | 186 |
+| 5x | 1346 | 66 | 963 | 405 |
+
+I left this out when I first posted the page. Another AI's review caught it. Which kind of silence bothers a caller more hasn't been tested here. To recount: `python3 study15/split.py`.
+
 Against just enough, the gain was 5 ms at 1x and 12 ms at 2x. I expect they're too small to hear. It was 48 to 61 ms at 4x and 5x. Against first only, it was 281 and 506 ms at those speeds.
 
 In this simulator, a later sentence needs a chance above 0.75 at 1x, 0.65 at 2x and 3x, and 0.50 at 4x and 5x. First sentences need 0.30 at 1x and 0.20 above that. These settings won't fit every system.
