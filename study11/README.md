@@ -1,3 +1,5 @@
+December 29, 2026: A simpler rule beat this advice on fresh simulated cases in [Study 15](../study15/README.md).
+
 # Study 11: How much speech should be ready?
 
 **One sentence at the usual speed and at 2x slower, and two from about 4x slower.** A rule that works it out for each reply does a little better at 3x and 5x. At 4x it only tied always preparing two, so it failed the standard I set beforehand.

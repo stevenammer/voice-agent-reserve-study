@@ -1,0 +1,7 @@
+1x slower, silence in ms: {'first': 80, 'two': 99, 'enough': 80, 'bar': 75} | wasted share: {'first': 0.18, 'two': 0.22, 'enough': 0.18, 'bar': 0.18} | higher bar minus first -5 (-9 to -1), two -23 (-28 to -19), enough -5 (-8 to -1)
+2x slower, silence in ms: {'first': 257, 'two': 333, 'enough': 257, 'bar': 245} | wasted share: {'first': 0.24, 'two': 0.33, 'enough': 0.24, 'bar': 0.24} | higher bar minus first -12 (-21 to -4), two -88 (-100 to -78), enough -12 (-20 to -3)
+3x slower, silence in ms: {'first': 615, 'two': 644, 'enough': 560, 'bar': 541} | wasted share: {'first': 0.27, 'two': 0.34, 'enough': 0.31, 'bar': 0.27} | higher bar minus first -75 (-93 to -58), two -103 (-123 to -82), enough -19 (-36 to -3)
+4x slower, silence in ms: {'first': 1194, 'two': 1001, 'enough': 974, 'bar': 913} | wasted share: {'first': 0.29, 'two': 0.36, 'enough': 0.35, 'bar': 0.3} | higher bar minus first -281 (-318 to -248), two -88 (-111 to -65), enough -61 (-85 to -38)
+5x slower, silence in ms: {'first': 1893, 'two': 1448, 'enough': 1435, 'bar': 1387} | wasted share: {'first': 0.31, 'two': 0.36, 'enough': 0.38, 'bar': 0.32} | higher bar minus first -506 (-569 to -454), two -61 (-93 to -29), enough -48 (-79 to -15)
+1. Beats both fixed rules: YES
+2. Beats just enough: YES

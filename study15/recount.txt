@@ -1,0 +1,6 @@
+1x: {'first': 80, 'two': 99, 'enough': 80, 'bar': 75} | higher bar minus first -5 (-8 to -1), two -23 (-28 to -19), enough -5 (-8 to -1)
+2x: {'first': 257, 'two': 333, 'enough': 257, 'bar': 245} | higher bar minus first -12 (-21 to -4), two -88 (-99 to -78), enough -12 (-21 to -4)
+3x: {'first': 615, 'two': 644, 'enough': 560, 'bar': 541} | higher bar minus first -75 (-92 to -59), two -103 (-123 to -83), enough -19 (-35 to -3)
+4x: {'first': 1194, 'two': 1001, 'enough': 974, 'bar': 913} | higher bar minus first -281 (-317 to -247), two -88 (-111 to -65), enough -61 (-84 to -39)
+5x: {'first': 1893, 'two': 1448, 'enough': 1435, 'bar': 1387} | higher bar minus first -506 (-565 to -454), two -61 (-92 to -28), enough -48 (-79 to -15)
+1: YES | 2: YES

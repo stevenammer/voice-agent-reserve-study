@@ -1,6 +1,6 @@
 # Voice agent reserve study
 
-**Newer:** [Study 12](study12/README.md) found a modest win for preparing just enough with a slower real voice. [Study 13](study13/README.md) couldn't tell whether preparing only the first sentence cuts slow waits on busy machines. [Study 11](study11/README.md) finds one sentence is enough at usual speed and 2x slower, and two from about 4x slower in the simulator.
+**Newer:** [Study 15](study15/README.md) found a simpler rule that beat Study 11’s advice on fresh simulated cases. [Study 12](study12/README.md) found a modest win for preparing just enough with a slower real voice. [Study 13](study13/README.md) couldn't tell whether preparing only the first sentence cuts slow waits on busy machines. [Study 11](study11/README.md) contains the earlier simulator advice that Study 15 revisited.
 
 New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
 
@@ -66,6 +66,7 @@ Run the hardware study yourself: install `piper-tts` and `onnxruntime`, download
 
 ## Files
 
+- [study15/](study15/README.md): the fresh simulator test of a higher bar for later sentences.
 - [study11/](study11/README.md): the slower voice simulator study, proof, results and checks.
 - `study9/`: the preregistration, the run log, the hardware runner (`run9.py`, `rt9.py`), the simulator with the reserve rule (`sim9.py`), tests, raw results (`results/real9.json`, numbers only) and the analysis output.
 - `sim.py`, `policies.py`, `study2/`, `study3/`, `study5/`, `study7/`: the earlier simulator and policy code this study builds on, plus the measured speech-timing tables for the synthetic library replies.
