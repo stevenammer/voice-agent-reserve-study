@@ -1,0 +1,31 @@
+missing machines: none
+machine-a: Intel(R) Xeon(R) CPU @ 2.20GHz, speech on processors [0, 1, 2, 3], 1.61 s to make 1 s of speech, 60 of 60 seeds
+  first  silence 289, before any speech beyond the opening clip 159, inside 129, slowest 5% from 2046, speech made 8608 s
+  two    silence 415, before any speech beyond the opening clip 381, inside 34, slowest 5% from 2979, speech made 11392 s
+  enough silence 362, before any speech beyond the opening clip 330, inside 32, slowest 5% from 2664, speech made 11257 s
+  just enough minus two -53 (-104 to -3), minus first +73 (-4 to +160), sentences called for 1.89
+machine-b: Intel(R) Xeon(R) CPU @ 2.20GHz, speech on processors [0, 1, 2, 3], 1.88 s to make 1 s of speech, 60 of 60 seeds, LEFT OUT
+  first  silence 309, before any speech beyond the opening clip 139, inside 170, slowest 5% from 1767, speech made 9771 s
+  two    silence 422, before any speech beyond the opening clip 390, inside 31, slowest 5% from 2829, speech made 12583 s
+  enough silence 378, before any speech beyond the opening clip 340, inside 38, slowest 5% from 2521, speech made 12497 s
+  just enough minus two -44 (-114 to +26), minus first +69 (-15 to +158), sentences called for 2.0
+machine-c: Intel(R) Xeon(R) CPU @ 2.20GHz, speech on processors [0, 2], 2.66 s to make 1 s of speech, 60 of 60 seeds
+  first  silence 1418, before any speech beyond the opening clip 662, inside 757, slowest 5% from 4664, speech made 10001 s
+  two    silence 1609, before any speech beyond the opening clip 1510, inside 99, slowest 5% from 5584, speech made 11461 s
+  enough silence 1827, before any speech beyond the opening clip 1719, inside 108, slowest 5% from 7010, speech made 16082 s
+  just enough minus two +217 (+97 to +342), minus first +408 (+231 to +599), sentences called for 2.42
+machine-d: Intel(R) Xeon(R) CPU @ 2.20GHz, speech on processors [0, 2], 3.01 s to make 1 s of speech, 60 of 60 seeds
+  first  silence 2066, before any speech beyond the opening clip 948, inside 1118, slowest 5% from 6101, speech made 10951 s
+  two    silence 1968, before any speech beyond the opening clip 1814, inside 153, slowest 5% from 7059, speech made 11649 s
+  enough silence 2504, before any speech beyond the opening clip 2351, inside 153, slowest 5% from 8717, speech made 16959 s
+  just enough minus two +537 (+351 to +780), minus first +439 (+172 to +743), sentences called for 2.59
+
+Plain speed, 60 seeds, 1 machine(s)
+  Main: just enough minus always two -53 (-104 to -3) YES 
+  Second: just enough minus first +73 (-4 to +160) CAN'T TELL
+
+Slowed, 120 seeds, 2 machine(s)
+  Main: just enough minus always two +374 (+259 to +513) NO, it loses 
+  Second: just enough minus first +423 (+264 to +600) NO, it loses
+
+Advice: just enough only at plain speed

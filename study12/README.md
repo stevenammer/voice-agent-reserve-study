@@ -1,3 +1,5 @@
+**December 29, 2026:** My win for just enough over first sentence only didn't repeat at plain speed. I can't tell from [Study 14](../study14/README.md).
+
 # Study 12: Does just enough help with a slower voice?
 
 **YES, by the rules written before the run, but it's a modest win and not on every measure.** With a real voice a bit slower than real time, preparing just enough sentences cut silence per reply by 49 ms against first sentence only (range -90 to -9) and by 131 ms against whole replies (range -179 to -84).

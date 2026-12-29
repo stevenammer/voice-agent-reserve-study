@@ -1,3 +1,5 @@
+**December 29, 2026:** The simulator behind this page got the direction wrong for slow real voices. I treat this advice as untested outside the simulator. [Study 14](../study14/README.md).
+
 # Study 15: A higher bar for later sentences
 
 The simpler rule won. I prepare likely first sentences as usual, and prepare a later sentence only when it's much more likely to be needed. Across 160 fresh simulated runs, it had less silence than all three rivals at every voice speed from 1x to 5x. Did it beat both fixed rules? **YES.** Did it beat just enough, my timing rule? **YES.** I'd guessed no on the second question, so I was wrong.

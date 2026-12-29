@@ -1,3 +1,5 @@
+**December 29, 2026:** With a real slow voice, just enough lost to always two and to first sentence only. Don't follow this page's advice for slow voices. [Study 14](../study14/README.md).
+
 December 29, 2026: A simpler rule beat this advice on fresh simulated cases in [Study 15](../study15/README.md).
 
 # Study 11: How much speech should be ready?

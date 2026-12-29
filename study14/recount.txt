@@ -1,0 +1,6 @@
+plain seeds 120 {'first': 299.0, 'two': 418.7, 'enough': 370.4}
+  enough minus two: -48.3 (-91.6 to -5.3); less silence on 64 of 120 seeds
+  enough minus first: +71.4 (+13.1 to +131.5); less silence on 50 of 120 seeds
+slowed seeds 120 {'first': 1735.8, 'two': 1785.0, 'enough': 2158.8}
+  enough minus two: +373.9 (+259.8 to +509.4); less silence on 25 of 120 seeds
+  enough minus first: +423.0 (+267.3 to +596.5); less silence on 33 of 120 seeds

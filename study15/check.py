@@ -67,7 +67,7 @@ def main():
     require([(round(knobs[f'{v} bar'][0], 2), round(sum(knobs[f'{v} bar']), 2)) for v in range(1, 6)] == [(0.3, 0.75), (0.2, 0.65), (0.2, 0.65), (0.2, 0.5), (0.2, 0.5)], 'Thresholds differ')
     clean = re.sub(r'`[^`]*`', '', re.sub(r'\]\([^)]*\)', ']', page))
     nums = re.findall(r'(?<![\w.])[+-]?\d+(?:\.\d+)?', clean)
-    expected = '15 160 1 5 11 99.4 99.4 1 80 99 80 75 -5 -8 -1 2 257 333 257 245 -12 -20 -3 3 615 644 560 541 -19 -36 -3 4 1194 1001 974 913 -61 -85 -38 5 1893 1448 1435 1387 -48 -79 -15 5 1 12 2 48 61 4 5 281 506 0.75 1 0.65 2 3 0.50 4 5 0.30 1 0.20 3 5 27 31 30 35 32 38 14'.split()
+    expected = '29 2026 14 15 160 1 5 11 99.4 99.4 1 80 99 80 75 -5 -8 -1 2 257 333 257 245 -12 -20 -3 3 615 644 560 541 -19 -36 -3 4 1194 1001 974 913 -61 -85 -38 5 1893 1448 1435 1387 -48 -79 -15 5 1 12 2 48 61 4 5 281 506 0.75 1 0.65 2 3 0.50 4 5 0.30 1 0.20 3 5 27 31 30 35 32 38 14'.split()
     require(nums == expected, f'Page number inventory differs: {nums}')
     print('Hashes, recount, points, waste, verdicts, thresholds and page numbers match.')
 
