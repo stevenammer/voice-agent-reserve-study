@@ -2,6 +2,8 @@
 
 **One sentence at the usual speed and at 2x slower, and two from about 4x slower.** A rule that works it out for each reply does a little better at 3x and 5x. At 4x it only tied always preparing two, so it failed the standard I set beforehand.
 
+December 29, 2026: A real slower voice has now been tried in [Study 12](../study12/README.md).
+
 The question: if a voice makes speech slower than it plays, how many sentences should be ready before the caller stops talking?
 
 ## The fairer test
@@ -26,7 +28,7 @@ Here, 1x means the voice takes about 0.35 seconds to make one second of speech. 
 
 [Opening.lean](Opening.lean) proves that the rule's answer leaves no silence, nothing smaller does, and preparing one more sentence never hurts. It also proves that a queue delay of q is harmless exactly when every sentence has q to spare. The proof assumes the opening is ready when the caller stops and the rest is made one sentence after another. The shared simulator can break those assumptions, so the rule is an estimate there, not a guarantee.
 
-Python and the proved rule agreed on 20,000 random replies. The check caught a planted bug on 2,197. The simulator uses invented library callers and one voice's timings scaled up. A real-hardware test with a slower voice is running, but it has no always-two arm, so it can't establish whether the timing rule beats that fixed rule.
+Python and the proved rule agreed on 20,000 random replies. The check caught a planted bug on 2,197. The simulator uses invented library callers and one voice's timings scaled up. A real-hardware test with a slower voice ([Study 12](../study12/README.md)) has since run, but it has no always-two arm, so it can't establish whether the timing rule beats that fixed rule.
 
 ## Check the results
 

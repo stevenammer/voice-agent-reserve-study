@@ -1,0 +1,12 @@
+machine-a: Intel(R) Xeon(R) CPU @ 2.20GHz, 1.21 s to make 1 s of speech, 2 caller(s), 60 of 60 seeds
+  silence per reply, ms: {'whole': 815, 'first': 668, 'enough': 671} | before the first sentence: {'whole': 771, 'first': 241, 'enough': 480} | speech made, s: {'whole': 18482, 'first': 15261, 'enough': 16675} | sentences prepared 1.6
+  just enough minus first +4 (-46 to +57), minus whole -144 (-208 to -81)
+machine-b: Intel(R) Xeon(R) CPU @ 2.20GHz, 1.15 s to make 1 s of speech, 2 caller(s), 60 of 60 seeds
+  silence per reply, ms: {'whole': 772, 'first': 756, 'enough': 654} | before the first sentence: {'whole': 720, 'first': 259, 'enough': 422} | speech made, s: {'whole': 19016, 'first': 15498, 'enough': 16771} | sentences prepared 1.57
+  just enough minus first -102 (-162 to -43), minus whole -118 (-187 to -53)
+
+COUNTED: 120 seeds, 2 machine(s)
+  Q1, against first only: -49 ms (-90 to -9) YES
+  Q2, against whole: -131 ms (-179 to -84) YES
+
+The new way wins: YES

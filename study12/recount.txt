@@ -1,0 +1,20 @@
+
+machine-a speed 1.21 callers 2 replies per way 1050
+  whole  silence 815  before start 771  inside 44  slowest 5% of replies from 3746 ms  replies with no silence 62%
+  first  silence 668  before start 241  inside 426  slowest 5% of replies from 2566 ms  replies with no silence 43%
+  enough silence 671  before start 480  inside 192  slowest 5% of replies from 3141 ms  replies with no silence 58%
+  against first: seeds lower 32, same 0, higher 28, middle seed -10 ms
+  against whole: seeds lower 42, same 0, higher 18, middle seed -148 ms
+
+machine-b speed 1.15 callers 2 replies per way 1058
+  whole  silence 772  before start 720  inside 52  slowest 5% of replies from 3614 ms  replies with no silence 63%
+  first  silence 756  before start 259  inside 497  slowest 5% of replies from 2726 ms  replies with no silence 42%
+  enough silence 654  before start 422  inside 231  slowest 5% of replies from 3156 ms  replies with no silence 57%
+  against first: seeds lower 39, same 1, higher 20, middle seed -79 ms
+  against whole: seeds lower 43, same 0, higher 17, middle seed -95 ms
+
+Both machines
+  just enough minus first -49 (-90 to -10)
+    leaving out any one seed: -55 to -42
+  just enough minus whole -131 (-179 to -84)
+    leaving out any one seed: -136 to -123
