@@ -1,0 +1,6 @@
+1x slower, silence in ms: {'whole': 117, 'first': 80, 'two': 94, 'enough': 80} | just enough minus whole -37 (-46 to -29), first +0 (+0 to +0), two -14 (-20 to -8)
+2x slower, silence in ms: {'whole': 404, 'first': 258, 'two': 325, 'enough': 258} | just enough minus whole -146 (-166 to -125), first +0 (-0 to +2), two -67 (-82 to -52)
+3x slower, silence in ms: {'whole': 755, 'first': 610, 'two': 629, 'enough': 561} | just enough minus whole -194 (-225 to -162), first -49 (-79 to -18), two -68 (-93 to -46)
+4x slower, silence in ms: {'whole': 1150, 'first': 1183, 'two': 993, 'enough': 982} | just enough minus whole -168 (-207 to -127), first -201 (-264 to -139), two -11 (-34 to +12)
+5x slower, silence in ms: {'whole': 1551, 'first': 1887, 'two': 1437, 'enough': 1403} | just enough minus whole -148 (-186 to -111), first -484 (-571 to -397), two -34 (-62 to -10)
+Holds up in a fair fight: NO

@@ -1,0 +1,8 @@
+margin 0.0 | silence per reply in ms, lower is better
+1x slower: whole 125, first 75, enough 75 | first-whole -50 (-60 to -40) | enough-best(first) +0 (+0 to +0) | speech made {'whole': 12222, 'first': 11504, 'enough': 11504} | sentences prepared 1
+2x slower: whole 411, first 241, enough 241 | first-whole -170 (-195 to -145) | enough-best(first) +0 (+0 to +0) | speech made {'whole': 25593, 'first': 23773, 'enough': 23773} | sentences prepared 1.0
+3x slower: whole 786, first 597, enough 538 | first-whole -190 (-228 to -151) | enough-best(first) -59 (-83 to -38) | speech made {'whole': 40034, 'first': 37062, 'enough': 37637} | sentences prepared 1.33
+4x slower: whole 1153, first 1195, enough 949 | first-whole +42 (-27 to +112) | enough-best(whole) -204 (-241 to -163) | speech made {'whole': 55360, 'first': 51879, 'enough': 53431} | sentences prepared 1.84
+5x slower: whole 1556, first 1942, enough 1401 | first-whole +386 (+301 to +481) | enough-best(whole) -155 (-193 to -116) | speech made {'whole': 72026, 'first': 68371, 'enough': 69982} | sentences prepared 2.06
+P1: NO
+P2: YES

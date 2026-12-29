@@ -1,5 +1,7 @@
 # Voice agent reserve study
 
+**Newer:** [Study 11](study11/README.md) finds one sentence is enough at usual speed and 2x slower, and two from about 4x slower in the simulator.
+
 New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
 
 Does keeping one speech worker in reserve make a voice AI answer callers faster on a cheap laptop? We wrote the pass and fail rules down first, then ran it on real hardware.
@@ -62,6 +64,7 @@ Run the hardware study yourself: install `piper-tts` and `onnxruntime`, download
 
 ## Files
 
+- [study11/](study11/README.md): the slower voice simulator study, proof, results and checks.
 - `study9/`: the preregistration, the run log, the hardware runner (`run9.py`, `rt9.py`), the simulator with the reserve rule (`sim9.py`), tests, raw results (`results/real9.json`, numbers only) and the analysis output.
 - `sim.py`, `policies.py`, `study2/`, `study3/`, `study5/`, `study7/`: the earlier simulator and policy code this study builds on, plus the measured speech-timing tables for the synthetic library replies.
 
