@@ -8,7 +8,7 @@ The first result assumed a half-made line can be dropped free.
 | If the voice... | Fast voice (1x): keep vs preparing once | 3x slower voice: keep vs preparing once |
 | --- | --- | --- |
 | can stop any time | 0.18 to 0.39 s faster | 0.18 to 0.44 s faster |
-| must finish the line it's on, but can drop guesses still waiting | 0.16 to 0.35 s faster | 0.09 to 0.18 s faster |
+| must finish the line it's on, but can drop guesses still waiting | 0.16 to 0.35 s faster | 0.09 to 0.18 s faster (the smallest is under the 0.10 s I needed, so that one is "can't tell") |
 | must make every guess it was handed | 0.15 to 0.34 s faster | the win is gone (0.04 to 0.11 s slower) |
 
 **Correction.** An earlier write-up of this attack said the slow-voice win is gone if the voice "must finish a sentence it started". The code behind that number also made every guess still waiting in line, which is harsher. Both cases are shown above.

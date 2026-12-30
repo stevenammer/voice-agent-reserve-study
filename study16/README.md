@@ -11,6 +11,8 @@
 | 50% | No gain: -0.1 to +3.5 |
 | 100% | A gain of about 1 point in two steady cases, about zero elsewhere |
 
+**Read those rows as overload.** With sharing on, 33% to 97% of calls had a long pause even without a free worker (the "higher bar" setup). They don't show that a free worker is harmless at a load the system can carry.
+
 So "worse" goes away with heavy sharing. A real gain (2 points or more) still never appeared. A new rush shape with 4 workers also gave "no" on all 12 comparisons.
 
 ## Main number: % of calls with a pause over 600 ms (3 workers, 1x voice; lower is better)
