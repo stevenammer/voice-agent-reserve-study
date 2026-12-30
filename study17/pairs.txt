@@ -1,0 +1,62 @@
+I can't do Tuesday... | morning. Tuesday afternoon works => time:tuesday_afternoon | at all. How about Wednesday? => time:wednesday
+I can do Friday... | morning if that's open => time:friday_morning | or maybe not, Friday's out => other_day
+Monday evening... | is perfect for us => time:monday_evening | is no good, sorry => other_day
+I can't do mornings... | on Thursday, so make it Thursday afternoon => time:thursday_afternoon | or afternoons, call me back another time => callback
+Saturday... | afternoon works best => time:saturday_afternoon | is my daughter's game, can't do it => other_day
+Let's say Wednesday... | at night => time:wednesday_night | no, wait, make it Thursday => time:thursday
+Tomorrow... | morning is fine => time:tomorrow_morning | I'm busy, call me back => callback
+I'm off Sunday... | so Sunday afternoon => time:sunday_afternoon | but I won't be home at all, try Monday => time:monday
+Thursday morning... | works for me => time:thursday_morning | doesn't work, I have the dentist => time:thursday_afternoon
+Not this weekend... | morning, the weekend evening is fine => time:weekend_evening | at all, try next month in June => month:june
+That's too much... | for us right now => price_no | of a hurry, can you call back later? => callback
+That price is fine... | with me => price_ok | but I have to ask my wife => need_spouse
+It's not that... | much, actually, I can do that => price_ok | I don't want it, I'm just not interested => no_interest
+How much... | is it all together? => q_price | time is this presentation? => q_presentation
+I can't afford... | that this month => price_no | to miss work, can you call back later? => callback
+Honestly the price is... | too high => price_no | fine, sign us up => interested
+So it costs what... | how much again? => q_price | you said, that sounds good => interested
+I was thinking... | that's a lot of money => price_no | that sounds great => interested
+If it's under two hundred... | I can do that => price_ok | then why is there a presentation? => q_presentation
+Well, that's a lot... | cheaper than I thought, sounds good => interested | of money for us => price_no
+We're interested... | in Orlando => place:orlando | in hearing how much it is, what's the cost => q_price
+We were hoping for Orlando... | with the kids => place:orlando | but not anymore, Vegas would be better => place:vegas
+Not Branson... | please, what about Gatlinburg? => place:gatlinburg | or anywhere, we're not interested => no_interest
+Daytona sounds... | good to us => place:daytona | like a lot of driving, maybe Myrtle instead => place:myrtle
+I've already been to Vegas... | and loved it, send us to Vegas => place:vegas | so not Vegas again => other_place
+Could we go to Hawaii... | in March? => month:march | or is it only Williamsburg? => place:williamsburg
+We can travel in July... | if that works => month:july | no, not July, the kids have camp => other_month
+Probably October... | or so => month:october | wait, October's bad, November is better => month:november
+There's two of us... | and that's all => party:two | adults and three kids, so five people => party:five
+It'd be four people... | going => party:four | but I need to check with my husband first => need_spouse
+Yes... | please => yes | but how much is it? => q_price
+No... | thank you, we'll pass => no_interest | problem, Tuesday morning works => time:tuesday_morning
+Sure... | sounds fun => interested | if it's not a timeshare thing, is it? => q_presentation
+Okay... | let's do it => interested | how about you call me back tomorrow => callback
+Yeah no... | I'm not interested => no_interest | yeah, that's fine, sign me up => interested
+I'm not sure... | what was that last part? => repeat | I should talk to my wife => need_spouse
+Hold on, can you say... | that again? => repeat | no more and take me off your list => dnc
+Please stop... | calling me => dnc | talking for a second, how much is it? => q_price
+I don't want you to... | call again => dnc | call now, call me back later => callback
+Can you call... | me back after six? => callback | it something other than a timeshare? Is this a timeshare? => q_presentation
+My wife... | is in, let's do it => spouse_ok | isn't here, I need to talk to my wife => need_spouse
+My husband said... | yes, so sign us up => spouse_ok | no, we'll pass => no_interest
+Let me check... | with my partner first => need_spouse | my calendar, Friday afternoon works => time:friday_afternoon
+I'm driving... | so call me back => callback | to Orlando next month anyway, so Orlando => place:orlando
+Are you... | a real person? => human | going to make us sit through a presentation? => q_presentation
+I want to talk to... | a supervisor => human | my husband before anything => need_spouse
+I don't have... | my card on me => card_no | time for this, we'll pass => no_interest
+I can give you a card... | right now => card_yes | but not today, I won't give a card on the phone => card_no
+Do you need my card... | number now? Okay, that's fine => card_yes | because I don't give that out, no card => card_no
+We might be interested... | if the price is right, what's the price => q_price | but not right now, no thanks => no_interest
+This sounds good... | to us => interested | but it's too expensive => price_no
+That's not going to work... | Monday, try Friday => time:friday | for us at all, no thanks => no_interest
+I work nights... | so mornings on Tuesday => time:tuesday_morning | call me another time => callback
+Friday works... | great, Friday evening => time:friday_evening | for my wife but not for me, Saturday is better => time:saturday
+We just had a baby... | so maybe September => month:september | so we're not interested => no_interest
+I'll take it... | if I can go in May => month:may | back, that's too much => price_no
+The last guy told me... | there was no presentation, is there a presentation? => q_presentation | it was cheaper, that's too high => price_no
+Wednesday afternoon... | is good => time:wednesday_afternoon | I can't, Wednesday night instead => time:wednesday_night
+What if... | we go in August instead? => month:august | my wife says no, I need to ask my wife => need_spouse
+Go ahead... | I'm listening, sounds fun so far => interested | and take me off your list => dnc
+I guess... | we could do Sunday evening => time:sunday_evening | not, no thank you => no_interest
+Give me until... | tomorrow afternoon => time:tomorrow_afternoon | I talk to my husband => need_spouse

@@ -1,6 +1,8 @@
 # Voice agent reserve study
 
-**Newer:** [Study 14](study14/README.md) found that just enough lost to both always two and first sentence only with a real slow voice. Its plain-speed result rests on one machine, and first sentence only was no worse. [Study 15](study15/README.md) tested a higher bar only in a simulator, whose slow-voice direction Study 14 didn't confirm. [Study 12](study12/README.md) tested just enough on a real voice. [Study 13](study13/README.md) couldn't tell whether first sentence only cuts slow waits. [Study 11](study11/README.md) contains earlier simulator advice that doesn't hold for the real slow voice.
+**Newest:** [Study 16](study16/README.md) says keeping a voice worker free doesn't help in a rush, in a simulator. [Study 17](study17/README.md) says letting the next line keep changing while the caller talks is faster, unless a slow voice has to make every guess it was handed. Both use made-up callers.
+
+**Before that:** [Study 14](study14/README.md) found that just enough lost to both always two and first sentence only with a real slow voice. Its plain-speed result rests on one machine, and first sentence only was no worse. [Study 15](study15/README.md) tested a higher bar only in a simulator, whose slow-voice direction Study 14 didn't confirm. [Study 12](study12/README.md) tested just enough on a real voice. [Study 13](study13/README.md) couldn't tell whether first sentence only cuts slow waits. [Study 11](study11/README.md) contains earlier simulator advice that doesn't hold for the real slow voice.
 
 
 New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
@@ -67,6 +69,8 @@ Run the hardware study yourself: install `piper-tts` and `onnxruntime`, download
 
 ## Files
 
+- [study16/](study16/README.md): the simulator test of keeping a worker free in a rush.
+- [study17/](study17/README.md): the simulator test of letting the next line keep changing.
 - [study14/](study14/README.md): the real voice test of just enough against always two.
 - [study15/](study15/README.md): the fresh simulator test of a higher bar for later sentences.
 - [study11/](study11/README.md): the slower voice simulator study, proof, results and checks.
